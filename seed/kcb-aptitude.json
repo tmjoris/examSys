@@ -1,0 +1,2346 @@
+[
+ {
+  "course": "KCB-PREP",
+  "examName": "KCB Aptitude Set A (Dec 2025 graduate test)",
+  "durationMinutes": 57,
+  "questions": [
+   {
+    "q": "A3. Which statement must be true? Vincent has a paper route. Each morning, he delivers 37 newspapers to customers in his neighborhood. It takes Vincent 50 minutes to deliver all the papers. If Vincent is sick or has other plans, his friend Thomas, who lives on the same street, will sometimes deliver the papers for him.",
+    "options": [
+     "Vincent and Thomas live in the same neighborhood.",
+     "It takes Thomas more than 50 minutes to deliver the papers.",
+     "It is dark outside when Vincent begins his deliveries.",
+     "Thomas would like to have his own paper route."
+    ],
+    "answer": "Vincent and Thomas live in the same neighborhood.",
+    "why": "The passage says Thomas lives on the same street as Vincent, so they share a neighborhood. Nothing is said about Thomas's speed, the time of day, or his wishes."
+   },
+   {
+    "q": "A4. Which statement must be true? Ten new TV shows appeared in September. Five were sitcoms, three were hour-long dramas and two were news-magazine shows. By January, only seven were still on the air. Five of the shows that remained were sitcoms.",
+    "options": [
+     "Only one of the news-magazine shows remained on the air.",
+     "Only one of the hour-long dramas remained on the air.",
+     "At least one of the shows that was cancelled was an hour-long drama.",
+     "Television viewers prefer sitcoms over hour-long dramas."
+    ],
+    "answer": "At least one of the shows that was cancelled was an hour-long drama.",
+    "why": "All 5 sitcoms stayed, so the 3 cancelled shows came from the 3 dramas and 2 news shows. With only 2 news shows, at least one cancelled show must be a drama."
+   },
+   {
+    "q": "A5. Which statement must be true? Sara lives in a large city on the East Coast. Her younger cousin Marlee lives in the Mid-west in a small town with fewer than 1,000 residents. Marlee has visited Sara several times during the past five years. In the same period, Sara has visited Marlee only once.",
+    "options": [
+     "Marlee likes Sara better than Sara likes Marlee.",
+     "Sara thinks small towns are boring.",
+     "Sara is older than Marlee.",
+     "Marlee wants to move to the East Coast."
+    ],
+    "answer": "Sara is older than Marlee.",
+    "why": "Marlee is called Sara's 'younger cousin', so Sara is older. The other options are guesses about feelings or plans."
+   },
+   {
+    "q": "A6. A team of eight lumberjacks cut an average of 15,000 cubic feet of timber in a week. How many cubic feet will four lumberjacks cut in four weeks?",
+    "options": [
+     "30,000 cubic feet",
+     "25,000 cubic feet",
+     "32,000 cubic feet",
+     "16,000 cubic feet"
+    ],
+    "answer": "30,000 cubic feet",
+    "why": "8 people cut 15,000 a week, so one person cuts 1,875 a week. 4 people x 4 weeks x 1,875 = 30,000."
+   },
+   {
+    "q": "A7. After spending $402.22, the sum of $932.72 remains for the purchase of office stationery. What was the original sum?",
+    "options": [
+     "$1315.94",
+     "$1334.94",
+     "$1320.94",
+     "$1325.94",
+     "$1330.94"
+    ],
+    "answer": "$1334.94",
+    "why": "Original = spent + remaining = 402.22 + 932.72 = 1334.94."
+   },
+   {
+    "q": "A8. A person had $427 in a bank account but drew out a cheque for $23.70, another for $50.35 and a third for $26.95. How much remains in the account?",
+    "options": [
+     "$316",
+     "$321",
+     "$326",
+     "$331",
+     "$336"
+    ],
+    "answer": "$326",
+    "why": "The cheques total 23.70 + 50.35 + 26.95 = 101.00, and 427 - 101 = 326."
+   },
+   {
+    "q": "A9. The cost price of 10 articles is the same as the selling price of x articles. If the profit is 25%, then the value of x is:",
+    "options": [
+     "8",
+     "16",
+     "4",
+     "10"
+    ],
+    "answer": "8",
+    "why": "25% profit means selling price = 1.25 x cost. 10 x cost = x x 1.25 x cost, so x = 10 / 1.25 = 8."
+   },
+   {
+    "q": "A10. KCB Bank offers 5% compound interest calculated on a half-yearly basis. A customer deposits UGX 1600 on 1st January and UGX 1600 on 1st July of a year. At the end of the year, the interest gained is:",
+    "options": [
+     "UGX 121",
+     "UGX 123",
+     "UGX 120",
+     "UGX 122"
+    ],
+    "answer": "UGX 121",
+    "why": "5% a year paid half-yearly is 2.5% per half-year. The January deposit grows twice: 1600 x 1.025^2 = 1681. The July deposit grows once: 1600 x 1.025 = 1640. Total 3321 - 3200 deposited = 121."
+   },
+   {
+    "q": "A11. What is the difference between the compound interest on UGX 5000 for 1 and a half years at 4% per annum compounded yearly and compounded half-yearly?",
+    "options": [
+     "UGX 37.03",
+     "UGX 2.04",
+     "UGX 3.06",
+     "UGX 4.80",
+     "UGX 8.30"
+    ],
+    "answer": "UGX 2.04",
+    "why": "Yearly: 5000 x 1.04 x 1.02 = 5304 (the half year gets half the rate). Half-yearly: 5000 x 1.02^3 = 5306.04. The difference is 2.04."
+   },
+   {
+    "q": "A12. Joe is younger than Kathy. Mark was born after Joe. If these two statements are true, then 'Kathy is older than Mark' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "True",
+    "why": "Kathy is older than Joe, and Mark (born after Joe) is younger than Joe. So Kathy > Joe > Mark, and Kathy is older than Mark: true."
+   },
+   {
+    "q": "A13. Battery X lasts longer than Battery Y. Battery Y doesn't last as long as Battery Z. If these two statements are true, then 'Battery Z lasts longer than Battery X' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "Uncertain",
+    "why": "We only know Y is shorter-lived than both X and Z. X versus Z is never compared, so it is uncertain."
+   },
+   {
+    "q": "A14. Assume the statement is true and decide which conclusion follows. Statement: Government has spoiled many top-ranking financial institutions by appointing bureaucrats as Directors of these institutions. Conclusion I: Government should appoint Directors of financial institutes taking into consideration the person's expertise in finance. Conclusion II: The Director of a financial institute should have expertise commensurate with the financial work carried out by the institute.",
+    "options": [
+     "Only conclusion I follows",
+     "Only conclusion II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "answer": "Both I and II follow",
+    "why": "Bureaucrats without financial expertise spoiled the institutions, so both ideas follow: appoint people with finance expertise (I), matched to the institution's work (II)."
+   },
+   {
+    "q": "A15. Assume the statement is true and decide which conclusion follows. Statement: Population increase coupled with depleting resources is going to be the scenario of many developing countries in days to come. Conclusion I: The population of developing countries will not continue to increase in future. Conclusion II: It will be very difficult for the governments of developing countries to provide their people a decent quality of life.",
+    "options": [
+     "Only conclusion I follows",
+     "Only conclusion II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "answer": "Only conclusion II follows",
+    "why": "I contradicts the statement, which says population keeps increasing. II is the direct consequence of more people and fewer resources."
+   },
+   {
+    "q": "A16. Fill the blank: SCD, TEF, UGH, ____, WKL",
+    "options": [
+     "CMN",
+     "UJI",
+     "VIJ",
+     "IJT"
+    ],
+    "answer": "VIJ",
+    "why": "First letters run S, T, U, V, W. The pairs run CD, EF, GH, IJ, KL. So the missing term is VIJ."
+   },
+   {
+    "q": "A17. Fill the blank: FAG, GAF, HAI, IAH, ____",
+    "options": [
+     "JAK",
+     "HAL",
+     "HAK",
+     "JAI"
+    ],
+    "answer": "JAK",
+    "why": "Terms come in pairs that reverse the outer letters: FAG/GAF, HAI/IAH. The next pair starts JAK."
+   },
+   {
+    "q": "A18. Fill the blank: ELFA, GLHA, ILJA, ____, MLNA",
+    "options": [
+     "OLPA",
+     "KLMA",
+     "LLMA",
+     "KLLA"
+    ],
+    "answer": "KLLA",
+    "why": "First letters E, G, I, K, M and third letters F, H, J, L, N. L and A stay fixed, so the missing term is KLLA."
+   },
+   {
+    "q": "A19. An institute organised a fete, and 1/5 of the girls and 1/8 of the boys took part. What fraction of the total number of students took part?",
+    "options": [
+     "2/13",
+     "13/40",
+     "Data inadequate",
+     "None of these"
+    ],
+    "answer": "Data inadequate",
+    "why": "You cannot add 1/5 of the girls to 1/8 of the boys without knowing how many girls and boys there are, so the data is inadequate."
+   },
+   {
+    "q": "A21. A, B, C, D and E play a game of cards. A says to B: 'If you give me three cards, you will have as many as E has, and if I give you three cards, you will have as many as D has.' A and B together have 10 cards more than D and E together. B has two cards more than C, and the total number of cards is 133. How many cards does B have?",
+    "options": [
+     "23",
+     "25",
+     "27",
+     "29"
+    ],
+    "answer": "25",
+    "why": "B-3 = E and B+3 = D, so D+E = 2B. A+B = 2B+10, so A = B+10. C = B-2. Total: (B+10) + B + (B-2) + (B+3) + (B-3) = 5B+8 = 133, so B = 25."
+   },
+   {
+    "q": "A22. A pineapple costs UGX 7 each. A watermelon costs UGX 5 each. X spends UGX 38 on these fruits. The number of pineapples purchased is:",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "Data inadequate"
+    ],
+    "answer": "4",
+    "why": "7p + 5w = 38. Try p = 0..5: only p = 4 gives a whole number of watermelons (28 + 10 = 38, w = 2)."
+   },
+   {
+    "q": "A23. A girl counts on the fingers of her left hand: thumb 1, index finger 2, middle finger 3, ring finger 4, little finger 5, then reverses: ring finger 6, middle finger 7, and so on. She counts up to 1994. On which finger does she end?",
+    "options": [
+     "Thumb",
+     "Ring finger",
+     "Middle finger",
+     "Index finger"
+    ],
+    "answer": "Index finger",
+    "why": "The count repeats every 8 (thumb, index, middle, ring, little, ring, middle, index). 1994 = 8 x 249 + 2, and position 2 is the index finger."
+   },
+   {
+    "q": "A24. A man has UGX 480 in one-UGX notes, five-UGX notes and ten-UGX notes. The number of notes of each denomination is equal. What is the total number of notes he has?",
+    "options": [
+     "30",
+     "45",
+     "60",
+     "90"
+    ],
+    "answer": "90",
+    "why": "One of each note is 1 + 5 + 10 = 16. 480 / 16 = 30 of each kind, so 90 notes in total."
+   },
+   {
+    "q": "A25. Which one of the following is not a prime number?",
+    "options": [
+     "91",
+     "97",
+     "71",
+     "61"
+    ],
+    "answer": "91",
+    "why": "91 = 7 x 13. 97, 71 and 61 are prime."
+   },
+   {
+    "q": "A26. 112 x 54 = ?",
+    "options": [
+     "6048",
+     "6408",
+     "6804",
+     "6480"
+    ],
+    "answer": "6048",
+    "why": "112 x 54 = 112 x 50 + 112 x 4 = 5600 + 448 = 6048."
+   },
+   {
+    "q": "A27. (2^32 + 1) is completely divisible by a whole number. Which of the following numbers is also completely divisible by that number?",
+    "options": [
+     "2^16 + 1",
+     "2^16 - 1",
+     "7 x 2^23",
+     "2^96 + 1"
+    ],
+    "answer": "2^96 + 1",
+    "why": "Let a = 2^32. Then 2^96 + 1 = a^3 + 1 = (a + 1)(a^2 - a + 1), so it is divisible by a + 1 = 2^32 + 1, and so by any divisor of it."
+   },
+   {
+    "q": "A28. Arrange in a meaningful sequence: 1 Key, 2 Door, 3 Lock, 4 Room, 5 Switch on",
+    "options": [
+     "5, 1, 2, 4, 3",
+     "4, 2, 1, 5, 3",
+     "1, 2, 3, 5, 4",
+     "1, 3, 2, 4, 5"
+    ],
+    "answer": "1, 3, 2, 4, 5",
+    "why": "Take the key, unlock the lock, open the door, enter the room, switch on the light: 1, 3, 2, 4, 5."
+   },
+   {
+    "q": "A29. Arrange in a meaningful sequence: 1 Word, 2 Paragraph, 3 Sentence, 4 Letters, 5 Phrase",
+    "options": [
+     "4, 1, 5, 2, 3",
+     "4, 1, 3, 5, 2",
+     "4, 2, 5, 1, 3",
+     "4, 1, 5, 3, 2"
+    ],
+    "answer": "4, 1, 5, 3, 2",
+    "why": "From smallest to largest: letters, word, phrase, sentence, paragraph: 4, 1, 5, 3, 2."
+   },
+   {
+    "q": "A30. Arrange in a meaningful sequence: 1 Family, 2 Community, 3 Member, 4 Locality, 5 Country",
+    "options": [
+     "3, 1, 2, 4, 5",
+     "3, 1, 2, 5, 4",
+     "3, 1, 4, 2, 5",
+     "3, 1, 4, 5, 2"
+    ],
+    "answer": "3, 1, 4, 2, 5",
+    "why": "From smallest to largest: member, family, locality, community, country: 3, 1, 4, 2, 5."
+   },
+   {
+    "q": "A31. Choose the exact OPPOSITE of ENORMOUS",
+    "options": [
+     "Soft",
+     "Average",
+     "Tiny",
+     "Weak"
+    ],
+    "answer": "Tiny",
+    "why": "Enormous means very large; the opposite is tiny."
+   },
+   {
+    "q": "A32. Choose the exact OPPOSITE of ARTIFICIAL",
+    "options": [
+     "Red",
+     "Natural",
+     "Truthful",
+     "Solid"
+    ],
+    "answer": "Natural",
+    "why": "Artificial means man-made; the opposite is natural."
+   },
+   {
+    "q": "A33. Choose the exact OPPOSITE of EXODUS",
+    "options": [
+     "Influx",
+     "Home-coming",
+     "Return",
+     "Restoration"
+    ],
+    "answer": "Influx",
+    "why": "Exodus is a mass departure; the opposite is influx, a mass arrival."
+   },
+   {
+    "q": "A34. Choose the exact OPPOSITE of RELINQUISH",
+    "options": [
+     "Abdicate",
+     "Renounce",
+     "Possess",
+     "Deny"
+    ],
+    "answer": "Possess",
+    "why": "Relinquish means give up; the opposite is possess (keep). Abdicate and renounce are synonyms."
+   },
+   {
+    "q": "A35. Choose the exact OPPOSITE of EXPAND",
+    "options": [
+     "Convert",
+     "Condense",
+     "Congest",
+     "Conclude"
+    ],
+    "answer": "Condense",
+    "why": "Expand means grow larger; the opposite is condense (make smaller)."
+   },
+   {
+    "q": "A36. Choose the exact OPPOSITE of OBEYING",
+    "options": [
+     "Ordering",
+     "Following",
+     "Refusing",
+     "Contradicting"
+    ],
+    "answer": "Refusing",
+    "why": "Obeying means doing as told; the opposite is refusing."
+   },
+   {
+    "q": "A37. Choose the exact OPPOSITE of FRAUDULENT",
+    "options": [
+     "Candid",
+     "Direct",
+     "Forthright",
+     "Genuine"
+    ],
+    "answer": "Genuine",
+    "why": "Fraudulent means fake or deceitful; the opposite is genuine."
+   },
+   {
+    "q": "A38. What number comes next? 7, 10, 8, 11, 9, 12, ...",
+    "options": [
+     "9",
+     "10",
+     "13",
+     "14"
+    ],
+    "answer": "10",
+    "why": "The pattern alternates +3, -2: 7, 10, 8, 11, 9, 12, then 12 - 2 = 10."
+   },
+   {
+    "q": "A39. What number comes next? 36, 34, 30, 28, 24, ...",
+    "options": [
+     "20",
+     "22",
+     "23",
+     "26"
+    ],
+    "answer": "22",
+    "why": "The pattern alternates -2, -4: 36, 34, 30, 28, 24, then 24 - 2 = 22."
+   },
+   {
+    "q": "A40. What number comes next? 22, 21, 23, 22, 24, 23, ...",
+    "options": [
+     "22",
+     "24",
+     "25",
+     "26"
+    ],
+    "answer": "25",
+    "why": "The pattern alternates -1, +2: 22, 21, 23, 22, 24, 23, then 23 + 2 = 25."
+   },
+   {
+    "q": "A41. What number comes next? 53, 53, 40, 40, 27, 27, ...",
+    "options": [
+     "13",
+     "14",
+     "27",
+     "40"
+    ],
+    "answer": "14",
+    "why": "Each number appears twice and then drops by 13: 53, 40, 27, then 14."
+   },
+   {
+    "q": "A42. What number comes next? 21, 9, 21, 11, 21, 13, 21, ...",
+    "options": [
+     "14",
+     "15",
+     "21",
+     "23"
+    ],
+    "answer": "15",
+    "why": "21 alternates with a series that goes up by 2: 9, 11, 13, then 15."
+   },
+   {
+    "q": "A43. What number comes next? 58, 52, 46, 40, 34, ...",
+    "options": [
+     "26",
+     "28",
+     "30",
+     "32"
+    ],
+    "answer": "28",
+    "why": "Subtract 6 each time: 34 - 6 = 28."
+   },
+   {
+    "q": "A44. What number comes next? 8, 22, 8, 28, 8, ...",
+    "options": [
+     "8",
+     "30",
+     "34",
+     "36"
+    ],
+    "answer": "34",
+    "why": "8 alternates with a series that goes up by 6: 22, 28, then 34."
+   },
+   {
+    "q": "A45. What number comes next? 31, 29, 24, 22, 17, ...",
+    "options": [
+     "10",
+     "12",
+     "14",
+     "15"
+    ],
+    "answer": "15",
+    "why": "The pattern alternates -2, -5: 31, 29, 24, 22, 17, then 17 - 2 = 15."
+   },
+   {
+    "q": "A46. Complete the statement: 'Even if it rains I shall come' means ...",
+    "options": [
+     "if I come it will not rain",
+     "if it rains I shall not come",
+     "I will certainly come whether it rains or not",
+     "whenever there is rain I shall come",
+     "I am less likely to come if it rains"
+    ],
+    "answer": "I will certainly come whether it rains or not",
+    "why": "'Even if' means the condition does not change the outcome: I will come either way."
+   },
+   {
+    "q": "A47. Complete the statement: His appearance is unsmiling but ...",
+    "options": [
+     "his heart is full of compassion for others",
+     "he looks very serious on most occasions",
+     "people are afraid of him",
+     "he is uncompromising on matters of task performance",
+     "he is full of jealousy towards his colleagues"
+    ],
+    "answer": "his heart is full of compassion for others",
+    "why": "'But' signals a contrast with 'unsmiling', so the ending must be something warm."
+   },
+   {
+    "q": "A48. Complete the statement: It is not easy to remain tranquil when those around you ...",
+    "options": [
+     "behave in a socially acceptable manner",
+     "exhibit pleasant mannerism",
+     "are losing their heads",
+     "agree to whatever you say",
+     "exhibit generous and magnanimous gestures"
+    ],
+    "answer": "are losing their heads",
+    "why": "Staying calm is hard when others are panicking ('losing their heads')."
+   },
+   {
+    "q": "A49. Complete the statement: 'The food in this hotel is no match to what we ate in Hotel Kohinoor' means ...",
+    "options": [
+     "The food in this hotel is quite good compared to what we ate at Kohinoor",
+     "Hotel Kohinoor served us better quality food than what we get here",
+     "Both hotels have maintained good quality of food",
+     "It is better to eat food than remain hungry"
+    ],
+    "answer": "Hotel Kohinoor served us better quality food than what we get here",
+    "why": "'No match to' means much worse than, so Kohinoor's food was better."
+   },
+   {
+    "q": "A50. Complete the statement: Although initial investigations pointed towards him ...",
+    "options": [
+     "the preceding events corroborated his involvement in the crime",
+     "the additional information confirmed his guilt",
+     "the subsequent events established that he was guilty",
+     "the subsequent events proved that he was innocent",
+     "he gave an open confession of his crime"
+    ],
+    "answer": "the subsequent events proved that he was innocent",
+    "why": "'Although' signals the opposite of what the first part suggests: the evidence pointed at him, but he turned out innocent."
+   },
+   {
+    "q": "A51. Complete the statement: The weather outside was extremely pleasant and hence we decided to ...",
+    "options": [
+     "utilise our time in watching the television",
+     "refrain from going out for a morning walk",
+     "enjoy a morning ride in the open",
+     "employ this rare opportunity for writing letters",
+     "remain seated in our rooms in the bungalow"
+    ],
+    "answer": "enjoy a morning ride in the open",
+    "why": "Pleasant weather leads naturally to going outdoors; every other option stays inside or avoids going out."
+   },
+   {
+    "q": "A52. Which assumption is implicit? Statement: 'You are hereby appointed as a programmer with a probation period of one year and your performance will be reviewed at the end of the period for confirmation.' (a line in an appointment letter). Assumption I: The performance of an individual generally is not known at the time of the appointment offer. Assumption II: Generally, an individual tries to prove his worth in the probation period.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Both I and II are implicit",
+    "why": "A probation review only makes sense if performance is not yet known (I) and if people are expected to prove themselves in that time (II). Both are implicit."
+   },
+   {
+    "q": "A53. Which assumption is implicit? Statement: It is desirable to put the child in school at the age of 5 or so. Assumption I: At that age the child reaches the appropriate level of development and is ready to learn. Assumption II: Schools do not admit children after six years of age.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Only assumption I is implicit",
+    "why": "Recommending age 5 assumes children are ready to learn then (I). Nothing says schools refuse older children, so II is not implicit."
+   },
+   {
+    "q": "A54. Which assumption is implicit? Statement: 'In order to bring punctuality in our office, we must provide conveyance allowance to our employees.' (company in-charge to Personnel Manager). Assumption I: Conveyance allowance will not help in bringing punctuality. Assumption II: Discipline and reward should always go hand in hand.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Only assumption II is implicit",
+    "why": "Offering an allowance to get punctuality assumes rewards help discipline (II). I contradicts the speaker's plan."
+   },
+   {
+    "q": "A55. Which assumption is implicit? Statement: Unemployment allowance should be given to all unemployed youth above 18 years of age. Assumption I: There are unemployed youth who need monetary support. Assumption II: The government has sufficient funds to provide the allowance to all unemployed youth.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Both I and II are implicit",
+    "why": "Proposing the allowance assumes some youth need support (I), and recommending it for all assumes the money exists (II). Both are implicit."
+   },
+   {
+    "q": "A56. Six bells start tolling together and toll at intervals of 2, 4, 6, 8, 10 and 12 seconds respectively. In 30 minutes, how many times do they toll together?",
+    "options": [
+     "4",
+     "10",
+     "15",
+     "16"
+    ],
+    "answer": "16",
+    "why": "The bells toll together every LCM(2, 4, 6, 8, 10, 12) = 120 seconds = 2 minutes. In 30 minutes that is 15 more times, plus the first toll at the start: 16."
+   },
+   {
+    "q": "A57. Let N be the greatest number that will divide 1305, 4665 and 6905 leaving the same remainder in each case. The sum of the digits of N is:",
+    "options": [
+     "4",
+     "5",
+     "6",
+     "8"
+    ],
+    "answer": "4",
+    "why": "If the remainders are equal, N divides the differences: 3360, 2240, 5600. Their HCF is 1120, and 1 + 1 + 2 + 0 = 4."
+   },
+   {
+    "q": "A58. The greatest four-digit number which is divisible by 15, 25, 40 and 75 is:",
+    "options": [
+     "9000",
+     "9600",
+     "9400",
+     "9800"
+    ],
+    "answer": "9600",
+    "why": "LCM(15, 25, 40, 75) = 600. The largest 4-digit multiple is 600 x 16 = 9600."
+   },
+   {
+    "q": "A59. The GCD of 1.08, 0.36 and 0.9 is:",
+    "options": [
+     "0.03",
+     "0.9",
+     "0.18",
+     "0.108"
+    ],
+    "answer": "0.18",
+    "why": "Scale by 100: HCF(108, 36, 90) = 18, so the GCD is 0.18."
+   },
+   {
+    "q": "A60. The least multiple of 7 which leaves a remainder of 4 when divided by 6, 9, 15 and 18 is:",
+    "options": [
+     "74",
+     "94",
+     "184",
+     "364"
+    ],
+    "answer": "364",
+    "why": "LCM(6, 9, 15, 18) = 90, so the number is 90k + 4. It must be divisible by 7: k = 4 gives 364 = 7 x 52."
+   }
+  ]
+ },
+ {
+  "course": "KCB-PREP",
+  "examName": "KCB Aptitude Set B (Jul 2025 teller test)",
+  "durationMinutes": 16,
+  "questions": [
+   {
+    "q": "B1. Which statement must be true? Georgia is older than her cousin Marsha. Marsha's brother Bart is older than Georgia. When Marsha and Bart visit Georgia, all three like to play Monopoly. Marsha wins more often than Georgia does.",
+    "options": [
+     "When he plays Monopoly with Marsha and Georgia, Bart often loses.",
+     "Of the three, Georgia is the oldest.",
+     "Georgia hates to lose at Monopoly.",
+     "Of the three, Marsha is the youngest."
+    ],
+    "answer": "Of the three, Marsha is the youngest.",
+    "why": "Bart is older than Georgia, who is older than Marsha, so Marsha is the youngest. Who wins says nothing about age."
+   },
+   {
+    "q": "B2. KCB Bank Uganda invested UGX 600 million in a fixed deposit for 2 years at 10% p.a. compound interest. How much (in millions) will KCB get on maturity?",
+    "options": [
+     "650",
+     "700",
+     "726",
+     "300"
+    ],
+    "answer": "726",
+    "why": "600 x 1.10^2 = 600 x 1.21 = 726 million."
+   },
+   {
+    "q": "B3. After spending $302.22, a sum of $432.78 remains for the purchase of office stationery. What was the sum originally allowed?",
+    "options": [
+     "$715",
+     "$720",
+     "$725",
+     "$730",
+     "$735"
+    ],
+    "answer": "$735",
+    "why": "Original = 302.22 + 432.78 = 735."
+   },
+   {
+    "q": "B4. A restaurant bill is made up of $12.50 for starters, $28.55 for main courses and $8.95 for desserts, plus a 15% service charge. How much is the bill?",
+    "options": [
+     "$56.50",
+     "$57.50",
+     "$57.00",
+     "$59.50",
+     "$60.50"
+    ],
+    "answer": "$57.50",
+    "why": "12.50 + 28.55 + 8.95 = 50.00, and 50.00 x 1.15 = 57.50."
+   },
+   {
+    "q": "B5. The cost price of 20 articles is the same as the selling price of x articles. If the profit is 25%, then the value of x is:",
+    "options": [
+     "10",
+     "16",
+     "18",
+     "25"
+    ],
+    "answer": "16",
+    "why": "20 x cost = x x 1.25 x cost, so x = 20 / 1.25 = 16."
+   },
+   {
+    "q": "B6. A fruit basket contains more apples than lemons. There are more lemons in the basket than oranges. If these two statements are true, then 'The basket contains more apples than oranges' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "True",
+    "why": "Apples > lemons > oranges, so apples > oranges: true."
+   },
+   {
+    "q": "B7. The temperature on Monday was lower than on Tuesday. The temperature on Wednesday was lower than on Tuesday. If these two statements are true, then 'The temperature on Monday was higher than on Wednesday' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "Uncertain",
+    "why": "Tuesday was warmest, but Monday and Wednesday are never compared with each other: uncertain."
+   },
+   {
+    "q": "B8. Fill the blank: CMM, EOO, GQQ, ____, KUU",
+    "options": [
+     "GRR",
+     "GSS",
+     "ISS",
+     "ITT"
+    ],
+    "answer": "ISS",
+    "why": "First letters C, E, G, I, K and pairs MM, OO, QQ, SS, UU, so the missing term is ISS."
+   },
+   {
+    "q": "B9. The total of the ages of Amar, Akbar and Anthony is 80 years. What was the total of their ages three years ago?",
+    "options": [
+     "71 years",
+     "72 years",
+     "74 years",
+     "77 years"
+    ],
+    "answer": "71 years",
+    "why": "Each of the 3 people was 3 years younger: 80 - 9 = 71."
+   },
+   {
+    "q": "B10. Two bus tickets from city A to B and three tickets from city A to C cost UGX 77, but three tickets from A to B and two tickets from A to C cost UGX 73. What are the fares from A to B and from A to C?",
+    "options": [
+     "UGX 4, UGX 23",
+     "UGX 13, UGX 17",
+     "UGX 15, UGX 14",
+     "UGX 17, UGX 13"
+    ],
+    "answer": "UGX 13, UGX 17",
+    "why": "2B + 3C = 77 and 3B + 2C = 73. Adding gives 5(B + C) = 150, so B + C = 30. Subtracting gives C - B = 4. So B = 13, C = 17."
+   },
+   {
+    "q": "B11. A number of friends planned to spend UGX 96 on eatables for a picnic. Four of them did not turn up, so the remaining ones had to contribute UGX 4 each extra. How many attended the picnic?",
+    "options": [
+     "8",
+     "10",
+     "12",
+     "16"
+    ],
+    "answer": "8",
+    "why": "With n people planned: 96/(n-4) - 96/n = 4, so n(n-4) = 96 and n = 12. 12 - 4 = 8 attended."
+   },
+   {
+    "q": "B12. A woman says: 'If you reverse my own age, the figures represent my husband's age. He is, of course, senior to me, and the difference between our ages is one-eleventh of their sum.' The woman's age is:",
+    "options": [
+     "23",
+     "34",
+     "45",
+     "None of these"
+    ],
+    "answer": "45",
+    "why": "Ages 10a+b and 10b+a. Difference 9(b-a) = sum/11 = (a+b), so 8b = 10a, a = 4, b = 5. She is 45, he is 54 (difference 9, sum 99)."
+   },
+   {
+    "q": "B13. What least number must be added to 1056 so that the sum is completely divisible by 23?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "18"
+    ],
+    "answer": "2",
+    "why": "1056 = 23 x 45 + 21, so add 2 to reach 23 x 46 = 1058."
+   },
+   {
+    "q": "B14. Choose the exact OPPOSITE of COMMISSIONED",
+    "options": [
+     "Started",
+     "Closed",
+     "Finished",
+     "Terminated"
+    ],
+    "answer": "Terminated",
+    "why": "Commissioned means put into service; the opposite is terminated."
+   },
+   {
+    "q": "B15. Choose the exact OPPOSITE of MORTAL",
+    "options": [
+     "Divine",
+     "Immortal",
+     "Spiritual",
+     "Human"
+    ],
+    "answer": "Immortal",
+    "why": "Mortal means subject to death; the exact opposite is immortal."
+   },
+   {
+    "q": "B16. Choose the exact OPPOSITE of QUIESCENT",
+    "options": [
+     "Active",
+     "Dormant",
+     "Weak",
+     "Unconcerned"
+    ],
+    "answer": "Active",
+    "why": "Quiescent means inactive or dormant; the opposite is active."
+   }
+  ]
+ },
+ {
+  "course": "KCB-PREP",
+  "examName": "KCB Mock 1 (20 questions, 30 min)",
+  "durationMinutes": 30,
+  "questions": [
+   {
+    "q": "A5. Which statement must be true? Sara lives in a large city on the East Coast. Her younger cousin Marlee lives in the Mid-west in a small town with fewer than 1,000 residents. Marlee has visited Sara several times during the past five years. In the same period, Sara has visited Marlee only once.",
+    "options": [
+     "Marlee likes Sara better than Sara likes Marlee.",
+     "Sara thinks small towns are boring.",
+     "Sara is older than Marlee.",
+     "Marlee wants to move to the East Coast."
+    ],
+    "answer": "Sara is older than Marlee.",
+    "why": "Marlee is called Sara's 'younger cousin', so Sara is older. The other options are guesses about feelings or plans."
+   },
+   {
+    "q": "A55. Which assumption is implicit? Statement: Unemployment allowance should be given to all unemployed youth above 18 years of age. Assumption I: There are unemployed youth who need monetary support. Assumption II: The government has sufficient funds to provide the allowance to all unemployed youth.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Both I and II are implicit",
+    "why": "Proposing the allowance assumes some youth need support (I), and recommending it for all assumes the money exists (II). Both are implicit."
+   },
+   {
+    "q": "A48. Complete the statement: It is not easy to remain tranquil when those around you ...",
+    "options": [
+     "behave in a socially acceptable manner",
+     "exhibit pleasant mannerism",
+     "are losing their heads",
+     "agree to whatever you say",
+     "exhibit generous and magnanimous gestures"
+    ],
+    "answer": "are losing their heads",
+    "why": "Staying calm is hard when others are panicking ('losing their heads')."
+   },
+   {
+    "q": "A37. Choose the exact OPPOSITE of FRAUDULENT",
+    "options": [
+     "Candid",
+     "Direct",
+     "Forthright",
+     "Genuine"
+    ],
+    "answer": "Genuine",
+    "why": "Fraudulent means fake or deceitful; the opposite is genuine."
+   },
+   {
+    "q": "A33. Choose the exact OPPOSITE of EXODUS",
+    "options": [
+     "Influx",
+     "Home-coming",
+     "Return",
+     "Restoration"
+    ],
+    "answer": "Influx",
+    "why": "Exodus is a mass departure; the opposite is influx, a mass arrival."
+   },
+   {
+    "q": "A10. KCB Bank offers 5% compound interest calculated on a half-yearly basis. A customer deposits UGX 1600 on 1st January and UGX 1600 on 1st July of a year. At the end of the year, the interest gained is:",
+    "options": [
+     "UGX 121",
+     "UGX 123",
+     "UGX 120",
+     "UGX 122"
+    ],
+    "answer": "UGX 121",
+    "why": "5% a year paid half-yearly is 2.5% per half-year. The January deposit grows twice: 1600 x 1.025^2 = 1681. The July deposit grows once: 1600 x 1.025 = 1640. Total 3321 - 3200 deposited = 121."
+   },
+   {
+    "q": "B9. The total of the ages of Amar, Akbar and Anthony is 80 years. What was the total of their ages three years ago?",
+    "options": [
+     "71 years",
+     "72 years",
+     "74 years",
+     "77 years"
+    ],
+    "answer": "71 years",
+    "why": "Each of the 3 people was 3 years younger: 80 - 9 = 71."
+   },
+   {
+    "q": "A27. (2^32 + 1) is completely divisible by a whole number. Which of the following numbers is also completely divisible by that number?",
+    "options": [
+     "2^16 + 1",
+     "2^16 - 1",
+     "7 x 2^23",
+     "2^96 + 1"
+    ],
+    "answer": "2^96 + 1",
+    "why": "Let a = 2^32. Then 2^96 + 1 = a^3 + 1 = (a + 1)(a^2 - a + 1), so it is divisible by a + 1 = 2^32 + 1, and so by any divisor of it."
+   },
+   {
+    "q": "B12. A woman says: 'If you reverse my own age, the figures represent my husband's age. He is, of course, senior to me, and the difference between our ages is one-eleventh of their sum.' The woman's age is:",
+    "options": [
+     "23",
+     "34",
+     "45",
+     "None of these"
+    ],
+    "answer": "45",
+    "why": "Ages 10a+b and 10b+a. Difference 9(b-a) = sum/11 = (a+b), so 8b = 10a, a = 4, b = 5. She is 45, he is 54 (difference 9, sum 99)."
+   },
+   {
+    "q": "B8. Fill the blank: CMM, EOO, GQQ, ____, KUU",
+    "options": [
+     "GRR",
+     "GSS",
+     "ISS",
+     "ITT"
+    ],
+    "answer": "ISS",
+    "why": "First letters C, E, G, I, K and pairs MM, OO, QQ, SS, UU, so the missing term is ISS."
+   },
+   {
+    "q": "B6. A fruit basket contains more apples than lemons. There are more lemons in the basket than oranges. If these two statements are true, then 'The basket contains more apples than oranges' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "True",
+    "why": "Apples > lemons > oranges, so apples > oranges: true."
+   },
+   {
+    "q": "A49. Complete the statement: 'The food in this hotel is no match to what we ate in Hotel Kohinoor' means ...",
+    "options": [
+     "The food in this hotel is quite good compared to what we ate at Kohinoor",
+     "Hotel Kohinoor served us better quality food than what we get here",
+     "Both hotels have maintained good quality of food",
+     "It is better to eat food than remain hungry"
+    ],
+    "answer": "Hotel Kohinoor served us better quality food than what we get here",
+    "why": "'No match to' means much worse than, so Kohinoor's food was better."
+   },
+   {
+    "q": "A25. Which one of the following is not a prime number?",
+    "options": [
+     "91",
+     "97",
+     "71",
+     "61"
+    ],
+    "answer": "91",
+    "why": "91 = 7 x 13. 97, 71 and 61 are prime."
+   },
+   {
+    "q": "A40. What number comes next? 22, 21, 23, 22, 24, 23, ...",
+    "options": [
+     "22",
+     "24",
+     "25",
+     "26"
+    ],
+    "answer": "25",
+    "why": "The pattern alternates -1, +2: 22, 21, 23, 22, 24, 23, then 23 + 2 = 25."
+   },
+   {
+    "q": "A3. Which statement must be true? Vincent has a paper route. Each morning, he delivers 37 newspapers to customers in his neighborhood. It takes Vincent 50 minutes to deliver all the papers. If Vincent is sick or has other plans, his friend Thomas, who lives on the same street, will sometimes deliver the papers for him.",
+    "options": [
+     "Vincent and Thomas live in the same neighborhood.",
+     "It takes Thomas more than 50 minutes to deliver the papers.",
+     "It is dark outside when Vincent begins his deliveries.",
+     "Thomas would like to have his own paper route."
+    ],
+    "answer": "Vincent and Thomas live in the same neighborhood.",
+    "why": "The passage says Thomas lives on the same street as Vincent, so they share a neighborhood. Nothing is said about Thomas's speed, the time of day, or his wishes."
+   },
+   {
+    "q": "A54. Which assumption is implicit? Statement: 'In order to bring punctuality in our office, we must provide conveyance allowance to our employees.' (company in-charge to Personnel Manager). Assumption I: Conveyance allowance will not help in bringing punctuality. Assumption II: Discipline and reward should always go hand in hand.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Only assumption II is implicit",
+    "why": "Offering an allowance to get punctuality assumes rewards help discipline (II). I contradicts the speaker's plan."
+   },
+   {
+    "q": "A8. A person had $427 in a bank account but drew out a cheque for $23.70, another for $50.35 and a third for $26.95. How much remains in the account?",
+    "options": [
+     "$316",
+     "$321",
+     "$326",
+     "$331",
+     "$336"
+    ],
+    "answer": "$326",
+    "why": "The cheques total 23.70 + 50.35 + 26.95 = 101.00, and 427 - 101 = 326."
+   },
+   {
+    "q": "A16. Fill the blank: SCD, TEF, UGH, ____, WKL",
+    "options": [
+     "CMN",
+     "UJI",
+     "VIJ",
+     "IJT"
+    ],
+    "answer": "VIJ",
+    "why": "First letters run S, T, U, V, W. The pairs run CD, EF, GH, IJ, KL. So the missing term is VIJ."
+   },
+   {
+    "q": "A30. Arrange in a meaningful sequence: 1 Family, 2 Community, 3 Member, 4 Locality, 5 Country",
+    "options": [
+     "3, 1, 2, 4, 5",
+     "3, 1, 2, 5, 4",
+     "3, 1, 4, 2, 5",
+     "3, 1, 4, 5, 2"
+    ],
+    "answer": "3, 1, 4, 2, 5",
+    "why": "From smallest to largest: member, family, locality, community, country: 3, 1, 4, 2, 5."
+   },
+   {
+    "q": "A43. What number comes next? 58, 52, 46, 40, 34, ...",
+    "options": [
+     "26",
+     "28",
+     "30",
+     "32"
+    ],
+    "answer": "28",
+    "why": "Subtract 6 each time: 34 - 6 = 28."
+   }
+  ]
+ },
+ {
+  "course": "KCB-PREP",
+  "examName": "KCB Mock 2 (20 questions, 30 min)",
+  "durationMinutes": 30,
+  "questions": [
+   {
+    "q": "A28. Arrange in a meaningful sequence: 1 Key, 2 Door, 3 Lock, 4 Room, 5 Switch on",
+    "options": [
+     "5, 1, 2, 4, 3",
+     "4, 2, 1, 5, 3",
+     "1, 2, 3, 5, 4",
+     "1, 3, 2, 4, 5"
+    ],
+    "answer": "1, 3, 2, 4, 5",
+    "why": "Take the key, unlock the lock, open the door, enter the room, switch on the light: 1, 3, 2, 4, 5."
+   },
+   {
+    "q": "A59. The GCD of 1.08, 0.36 and 0.9 is:",
+    "options": [
+     "0.03",
+     "0.9",
+     "0.18",
+     "0.108"
+    ],
+    "answer": "0.18",
+    "why": "Scale by 100: HCF(108, 36, 90) = 18, so the GCD is 0.18."
+   },
+   {
+    "q": "A12. Joe is younger than Kathy. Mark was born after Joe. If these two statements are true, then 'Kathy is older than Mark' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "True",
+    "why": "Kathy is older than Joe, and Mark (born after Joe) is younger than Joe. So Kathy > Joe > Mark, and Kathy is older than Mark: true."
+   },
+   {
+    "q": "B5. The cost price of 20 articles is the same as the selling price of x articles. If the profit is 25%, then the value of x is:",
+    "options": [
+     "10",
+     "16",
+     "18",
+     "25"
+    ],
+    "answer": "16",
+    "why": "20 x cost = x x 1.25 x cost, so x = 20 / 1.25 = 16."
+   },
+   {
+    "q": "A22. A pineapple costs UGX 7 each. A watermelon costs UGX 5 each. X spends UGX 38 on these fruits. The number of pineapples purchased is:",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "Data inadequate"
+    ],
+    "answer": "4",
+    "why": "7p + 5w = 38. Try p = 0..5: only p = 4 gives a whole number of watermelons (28 + 10 = 38, w = 2)."
+   },
+   {
+    "q": "B11. A number of friends planned to spend UGX 96 on eatables for a picnic. Four of them did not turn up, so the remaining ones had to contribute UGX 4 each extra. How many attended the picnic?",
+    "options": [
+     "8",
+     "10",
+     "12",
+     "16"
+    ],
+    "answer": "8",
+    "why": "With n people planned: 96/(n-4) - 96/n = 4, so n(n-4) = 96 and n = 12. 12 - 4 = 8 attended."
+   },
+   {
+    "q": "A6. A team of eight lumberjacks cut an average of 15,000 cubic feet of timber in a week. How many cubic feet will four lumberjacks cut in four weeks?",
+    "options": [
+     "30,000 cubic feet",
+     "25,000 cubic feet",
+     "32,000 cubic feet",
+     "16,000 cubic feet"
+    ],
+    "answer": "30,000 cubic feet",
+    "why": "8 people cut 15,000 a week, so one person cuts 1,875 a week. 4 people x 4 weeks x 1,875 = 30,000."
+   },
+   {
+    "q": "A35. Choose the exact OPPOSITE of EXPAND",
+    "options": [
+     "Convert",
+     "Condense",
+     "Congest",
+     "Conclude"
+    ],
+    "answer": "Condense",
+    "why": "Expand means grow larger; the opposite is condense (make smaller)."
+   },
+   {
+    "q": "B1. Which statement must be true? Georgia is older than her cousin Marsha. Marsha's brother Bart is older than Georgia. When Marsha and Bart visit Georgia, all three like to play Monopoly. Marsha wins more often than Georgia does.",
+    "options": [
+     "When he plays Monopoly with Marsha and Georgia, Bart often loses.",
+     "Of the three, Georgia is the oldest.",
+     "Georgia hates to lose at Monopoly.",
+     "Of the three, Marsha is the youngest."
+    ],
+    "answer": "Of the three, Marsha is the youngest.",
+    "why": "Bart is older than Georgia, who is older than Marsha, so Marsha is the youngest. Who wins says nothing about age."
+   },
+   {
+    "q": "A47. Complete the statement: His appearance is unsmiling but ...",
+    "options": [
+     "his heart is full of compassion for others",
+     "he looks very serious on most occasions",
+     "people are afraid of him",
+     "he is uncompromising on matters of task performance",
+     "he is full of jealousy towards his colleagues"
+    ],
+    "answer": "his heart is full of compassion for others",
+    "why": "'But' signals a contrast with 'unsmiling', so the ending must be something warm."
+   },
+   {
+    "q": "A17. Fill the blank: FAG, GAF, HAI, IAH, ____",
+    "options": [
+     "JAK",
+     "HAL",
+     "HAK",
+     "JAI"
+    ],
+    "answer": "JAK",
+    "why": "Terms come in pairs that reverse the outer letters: FAG/GAF, HAI/IAH. The next pair starts JAK."
+   },
+   {
+    "q": "A53. Which assumption is implicit? Statement: It is desirable to put the child in school at the age of 5 or so. Assumption I: At that age the child reaches the appropriate level of development and is ready to learn. Assumption II: Schools do not admit children after six years of age.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Only assumption I is implicit",
+    "why": "Recommending age 5 assumes children are ready to learn then (I). Nothing says schools refuse older children, so II is not implicit."
+   },
+   {
+    "q": "A19. An institute organised a fete, and 1/5 of the girls and 1/8 of the boys took part. What fraction of the total number of students took part?",
+    "options": [
+     "2/13",
+     "13/40",
+     "Data inadequate",
+     "None of these"
+    ],
+    "answer": "Data inadequate",
+    "why": "You cannot add 1/5 of the girls to 1/8 of the boys without knowing how many girls and boys there are, so the data is inadequate."
+   },
+   {
+    "q": "A60. The least multiple of 7 which leaves a remainder of 4 when divided by 6, 9, 15 and 18 is:",
+    "options": [
+     "74",
+     "94",
+     "184",
+     "364"
+    ],
+    "answer": "364",
+    "why": "LCM(6, 9, 15, 18) = 90, so the number is 90k + 4. It must be divisible by 7: k = 4 gives 364 = 7 x 52."
+   },
+   {
+    "q": "B3. After spending $302.22, a sum of $432.78 remains for the purchase of office stationery. What was the sum originally allowed?",
+    "options": [
+     "$715",
+     "$720",
+     "$725",
+     "$730",
+     "$735"
+    ],
+    "answer": "$735",
+    "why": "Original = 302.22 + 432.78 = 735."
+   },
+   {
+    "q": "B14. Choose the exact OPPOSITE of COMMISSIONED",
+    "options": [
+     "Started",
+     "Closed",
+     "Finished",
+     "Terminated"
+    ],
+    "answer": "Terminated",
+    "why": "Commissioned means put into service; the opposite is terminated."
+   },
+   {
+    "q": "A42. What number comes next? 21, 9, 21, 11, 21, 13, 21, ...",
+    "options": [
+     "14",
+     "15",
+     "21",
+     "23"
+    ],
+    "answer": "15",
+    "why": "21 alternates with a series that goes up by 2: 9, 11, 13, then 15."
+   },
+   {
+    "q": "A45. What number comes next? 31, 29, 24, 22, 17, ...",
+    "options": [
+     "10",
+     "12",
+     "14",
+     "15"
+    ],
+    "answer": "15",
+    "why": "The pattern alternates -2, -5: 31, 29, 24, 22, 17, then 17 - 2 = 15."
+   },
+   {
+    "q": "A52. Which assumption is implicit? Statement: 'You are hereby appointed as a programmer with a probation period of one year and your performance will be reviewed at the end of the period for confirmation.' (a line in an appointment letter). Assumption I: The performance of an individual generally is not known at the time of the appointment offer. Assumption II: Generally, an individual tries to prove his worth in the probation period.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Both I and II are implicit",
+    "why": "A probation review only makes sense if performance is not yet known (I) and if people are expected to prove themselves in that time (II). Both are implicit."
+   },
+   {
+    "q": "A51. Complete the statement: The weather outside was extremely pleasant and hence we decided to ...",
+    "options": [
+     "utilise our time in watching the television",
+     "refrain from going out for a morning walk",
+     "enjoy a morning ride in the open",
+     "employ this rare opportunity for writing letters",
+     "remain seated in our rooms in the bungalow"
+    ],
+    "answer": "enjoy a morning ride in the open",
+    "why": "Pleasant weather leads naturally to going outdoors; every other option stays inside or avoids going out."
+   }
+  ]
+ },
+ {
+  "course": "KCB-PREP",
+  "examName": "KCB Mock 3 (20 questions, 30 min)",
+  "durationMinutes": 30,
+  "questions": [
+   {
+    "q": "A46. Complete the statement: 'Even if it rains I shall come' means ...",
+    "options": [
+     "if I come it will not rain",
+     "if it rains I shall not come",
+     "I will certainly come whether it rains or not",
+     "whenever there is rain I shall come",
+     "I am less likely to come if it rains"
+    ],
+    "answer": "I will certainly come whether it rains or not",
+    "why": "'Even if' means the condition does not change the outcome: I will come either way."
+   },
+   {
+    "q": "A14. Assume the statement is true and decide which conclusion follows. Statement: Government has spoiled many top-ranking financial institutions by appointing bureaucrats as Directors of these institutions. Conclusion I: Government should appoint Directors of financial institutes taking into consideration the person's expertise in finance. Conclusion II: The Director of a financial institute should have expertise commensurate with the financial work carried out by the institute.",
+    "options": [
+     "Only conclusion I follows",
+     "Only conclusion II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "answer": "Both I and II follow",
+    "why": "Bureaucrats without financial expertise spoiled the institutions, so both ideas follow: appoint people with finance expertise (I), matched to the institution's work (II)."
+   },
+   {
+    "q": "A7. After spending $402.22, the sum of $932.72 remains for the purchase of office stationery. What was the original sum?",
+    "options": [
+     "$1315.94",
+     "$1334.94",
+     "$1320.94",
+     "$1325.94",
+     "$1330.94"
+    ],
+    "answer": "$1334.94",
+    "why": "Original = spent + remaining = 402.22 + 932.72 = 1334.94."
+   },
+   {
+    "q": "B7. The temperature on Monday was lower than on Tuesday. The temperature on Wednesday was lower than on Tuesday. If these two statements are true, then 'The temperature on Monday was higher than on Wednesday' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "Uncertain",
+    "why": "Tuesday was warmest, but Monday and Wednesday are never compared with each other: uncertain."
+   },
+   {
+    "q": "B2. KCB Bank Uganda invested UGX 600 million in a fixed deposit for 2 years at 10% p.a. compound interest. How much (in millions) will KCB get on maturity?",
+    "options": [
+     "650",
+     "700",
+     "726",
+     "300"
+    ],
+    "answer": "726",
+    "why": "600 x 1.10^2 = 600 x 1.21 = 726 million."
+   },
+   {
+    "q": "A38. What number comes next? 7, 10, 8, 11, 9, 12, ...",
+    "options": [
+     "9",
+     "10",
+     "13",
+     "14"
+    ],
+    "answer": "10",
+    "why": "The pattern alternates +3, -2: 7, 10, 8, 11, 9, 12, then 12 - 2 = 10."
+   },
+   {
+    "q": "A15. Assume the statement is true and decide which conclusion follows. Statement: Population increase coupled with depleting resources is going to be the scenario of many developing countries in days to come. Conclusion I: The population of developing countries will not continue to increase in future. Conclusion II: It will be very difficult for the governments of developing countries to provide their people a decent quality of life.",
+    "options": [
+     "Only conclusion I follows",
+     "Only conclusion II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "answer": "Only conclusion II follows",
+    "why": "I contradicts the statement, which says population keeps increasing. II is the direct consequence of more people and fewer resources."
+   },
+   {
+    "q": "A21. A, B, C, D and E play a game of cards. A says to B: 'If you give me three cards, you will have as many as E has, and if I give you three cards, you will have as many as D has.' A and B together have 10 cards more than D and E together. B has two cards more than C, and the total number of cards is 133. How many cards does B have?",
+    "options": [
+     "23",
+     "25",
+     "27",
+     "29"
+    ],
+    "answer": "25",
+    "why": "B-3 = E and B+3 = D, so D+E = 2B. A+B = 2B+10, so A = B+10. C = B-2. Total: (B+10) + B + (B-2) + (B+3) + (B-3) = 5B+8 = 133, so B = 25."
+   },
+   {
+    "q": "A18. Fill the blank: ELFA, GLHA, ILJA, ____, MLNA",
+    "options": [
+     "OLPA",
+     "KLMA",
+     "LLMA",
+     "KLLA"
+    ],
+    "answer": "KLLA",
+    "why": "First letters E, G, I, K, M and third letters F, H, J, L, N. L and A stay fixed, so the missing term is KLLA."
+   },
+   {
+    "q": "A4. Which statement must be true? Ten new TV shows appeared in September. Five were sitcoms, three were hour-long dramas and two were news-magazine shows. By January, only seven were still on the air. Five of the shows that remained were sitcoms.",
+    "options": [
+     "Only one of the news-magazine shows remained on the air.",
+     "Only one of the hour-long dramas remained on the air.",
+     "At least one of the shows that was cancelled was an hour-long drama.",
+     "Television viewers prefer sitcoms over hour-long dramas."
+    ],
+    "answer": "At least one of the shows that was cancelled was an hour-long drama.",
+    "why": "All 5 sitcoms stayed, so the 3 cancelled shows came from the 3 dramas and 2 news shows. With only 2 news shows, at least one cancelled show must be a drama."
+   },
+   {
+    "q": "B16. Choose the exact OPPOSITE of QUIESCENT",
+    "options": [
+     "Active",
+     "Dormant",
+     "Weak",
+     "Unconcerned"
+    ],
+    "answer": "Active",
+    "why": "Quiescent means inactive or dormant; the opposite is active."
+   },
+   {
+    "q": "A50. Complete the statement: Although initial investigations pointed towards him ...",
+    "options": [
+     "the preceding events corroborated his involvement in the crime",
+     "the additional information confirmed his guilt",
+     "the subsequent events established that he was guilty",
+     "the subsequent events proved that he was innocent",
+     "he gave an open confession of his crime"
+    ],
+    "answer": "the subsequent events proved that he was innocent",
+    "why": "'Although' signals the opposite of what the first part suggests: the evidence pointed at him, but he turned out innocent."
+   },
+   {
+    "q": "A29. Arrange in a meaningful sequence: 1 Word, 2 Paragraph, 3 Sentence, 4 Letters, 5 Phrase",
+    "options": [
+     "4, 1, 5, 2, 3",
+     "4, 1, 3, 5, 2",
+     "4, 2, 5, 1, 3",
+     "4, 1, 5, 3, 2"
+    ],
+    "answer": "4, 1, 5, 3, 2",
+    "why": "From smallest to largest: letters, word, phrase, sentence, paragraph: 4, 1, 5, 3, 2."
+   },
+   {
+    "q": "A13. Battery X lasts longer than Battery Y. Battery Y doesn't last as long as Battery Z. If these two statements are true, then 'Battery Z lasts longer than Battery X' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "Uncertain",
+    "why": "We only know Y is shorter-lived than both X and Z. X versus Z is never compared, so it is uncertain."
+   },
+   {
+    "q": "A44. What number comes next? 8, 22, 8, 28, 8, ...",
+    "options": [
+     "8",
+     "30",
+     "34",
+     "36"
+    ],
+    "answer": "34",
+    "why": "8 alternates with a series that goes up by 6: 22, 28, then 34."
+   },
+   {
+    "q": "B13. What least number must be added to 1056 so that the sum is completely divisible by 23?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "18"
+    ],
+    "answer": "2",
+    "why": "1056 = 23 x 45 + 21, so add 2 to reach 23 x 46 = 1058."
+   },
+   {
+    "q": "A58. The greatest four-digit number which is divisible by 15, 25, 40 and 75 is:",
+    "options": [
+     "9000",
+     "9600",
+     "9400",
+     "9800"
+    ],
+    "answer": "9600",
+    "why": "LCM(15, 25, 40, 75) = 600. The largest 4-digit multiple is 600 x 16 = 9600."
+   },
+   {
+    "q": "A32. Choose the exact OPPOSITE of ARTIFICIAL",
+    "options": [
+     "Red",
+     "Natural",
+     "Truthful",
+     "Solid"
+    ],
+    "answer": "Natural",
+    "why": "Artificial means man-made; the opposite is natural."
+   },
+   {
+    "q": "A56. Six bells start tolling together and toll at intervals of 2, 4, 6, 8, 10 and 12 seconds respectively. In 30 minutes, how many times do they toll together?",
+    "options": [
+     "4",
+     "10",
+     "15",
+     "16"
+    ],
+    "answer": "16",
+    "why": "The bells toll together every LCM(2, 4, 6, 8, 10, 12) = 120 seconds = 2 minutes. In 30 minutes that is 15 more times, plus the first toll at the start: 16."
+   },
+   {
+    "q": "A11. What is the difference between the compound interest on UGX 5000 for 1 and a half years at 4% per annum compounded yearly and compounded half-yearly?",
+    "options": [
+     "UGX 37.03",
+     "UGX 2.04",
+     "UGX 3.06",
+     "UGX 4.80",
+     "UGX 8.30"
+    ],
+    "answer": "UGX 2.04",
+    "why": "Yearly: 5000 x 1.04 x 1.02 = 5304 (the half year gets half the rate). Half-yearly: 5000 x 1.02^3 = 5306.04. The difference is 2.04."
+   }
+  ]
+ },
+ {
+  "course": "KCB-PREP",
+  "examName": "KCB Mock (random 20 each attempt, 30 min)",
+  "durationMinutes": 30,
+  "questionsPerAttempt": 20,
+  "questions": [
+   {
+    "q": "A3. Which statement must be true? Vincent has a paper route. Each morning, he delivers 37 newspapers to customers in his neighborhood. It takes Vincent 50 minutes to deliver all the papers. If Vincent is sick or has other plans, his friend Thomas, who lives on the same street, will sometimes deliver the papers for him.",
+    "options": [
+     "Vincent and Thomas live in the same neighborhood.",
+     "It takes Thomas more than 50 minutes to deliver the papers.",
+     "It is dark outside when Vincent begins his deliveries.",
+     "Thomas would like to have his own paper route."
+    ],
+    "answer": "Vincent and Thomas live in the same neighborhood.",
+    "why": "The passage says Thomas lives on the same street as Vincent, so they share a neighborhood. Nothing is said about Thomas's speed, the time of day, or his wishes."
+   },
+   {
+    "q": "A4. Which statement must be true? Ten new TV shows appeared in September. Five were sitcoms, three were hour-long dramas and two were news-magazine shows. By January, only seven were still on the air. Five of the shows that remained were sitcoms.",
+    "options": [
+     "Only one of the news-magazine shows remained on the air.",
+     "Only one of the hour-long dramas remained on the air.",
+     "At least one of the shows that was cancelled was an hour-long drama.",
+     "Television viewers prefer sitcoms over hour-long dramas."
+    ],
+    "answer": "At least one of the shows that was cancelled was an hour-long drama.",
+    "why": "All 5 sitcoms stayed, so the 3 cancelled shows came from the 3 dramas and 2 news shows. With only 2 news shows, at least one cancelled show must be a drama."
+   },
+   {
+    "q": "A5. Which statement must be true? Sara lives in a large city on the East Coast. Her younger cousin Marlee lives in the Mid-west in a small town with fewer than 1,000 residents. Marlee has visited Sara several times during the past five years. In the same period, Sara has visited Marlee only once.",
+    "options": [
+     "Marlee likes Sara better than Sara likes Marlee.",
+     "Sara thinks small towns are boring.",
+     "Sara is older than Marlee.",
+     "Marlee wants to move to the East Coast."
+    ],
+    "answer": "Sara is older than Marlee.",
+    "why": "Marlee is called Sara's 'younger cousin', so Sara is older. The other options are guesses about feelings or plans."
+   },
+   {
+    "q": "A6. A team of eight lumberjacks cut an average of 15,000 cubic feet of timber in a week. How many cubic feet will four lumberjacks cut in four weeks?",
+    "options": [
+     "30,000 cubic feet",
+     "25,000 cubic feet",
+     "32,000 cubic feet",
+     "16,000 cubic feet"
+    ],
+    "answer": "30,000 cubic feet",
+    "why": "8 people cut 15,000 a week, so one person cuts 1,875 a week. 4 people x 4 weeks x 1,875 = 30,000."
+   },
+   {
+    "q": "A7. After spending $402.22, the sum of $932.72 remains for the purchase of office stationery. What was the original sum?",
+    "options": [
+     "$1315.94",
+     "$1334.94",
+     "$1320.94",
+     "$1325.94",
+     "$1330.94"
+    ],
+    "answer": "$1334.94",
+    "why": "Original = spent + remaining = 402.22 + 932.72 = 1334.94."
+   },
+   {
+    "q": "A8. A person had $427 in a bank account but drew out a cheque for $23.70, another for $50.35 and a third for $26.95. How much remains in the account?",
+    "options": [
+     "$316",
+     "$321",
+     "$326",
+     "$331",
+     "$336"
+    ],
+    "answer": "$326",
+    "why": "The cheques total 23.70 + 50.35 + 26.95 = 101.00, and 427 - 101 = 326."
+   },
+   {
+    "q": "A9. The cost price of 10 articles is the same as the selling price of x articles. If the profit is 25%, then the value of x is:",
+    "options": [
+     "8",
+     "16",
+     "4",
+     "10"
+    ],
+    "answer": "8",
+    "why": "25% profit means selling price = 1.25 x cost. 10 x cost = x x 1.25 x cost, so x = 10 / 1.25 = 8."
+   },
+   {
+    "q": "A10. KCB Bank offers 5% compound interest calculated on a half-yearly basis. A customer deposits UGX 1600 on 1st January and UGX 1600 on 1st July of a year. At the end of the year, the interest gained is:",
+    "options": [
+     "UGX 121",
+     "UGX 123",
+     "UGX 120",
+     "UGX 122"
+    ],
+    "answer": "UGX 121",
+    "why": "5% a year paid half-yearly is 2.5% per half-year. The January deposit grows twice: 1600 x 1.025^2 = 1681. The July deposit grows once: 1600 x 1.025 = 1640. Total 3321 - 3200 deposited = 121."
+   },
+   {
+    "q": "A11. What is the difference between the compound interest on UGX 5000 for 1 and a half years at 4% per annum compounded yearly and compounded half-yearly?",
+    "options": [
+     "UGX 37.03",
+     "UGX 2.04",
+     "UGX 3.06",
+     "UGX 4.80",
+     "UGX 8.30"
+    ],
+    "answer": "UGX 2.04",
+    "why": "Yearly: 5000 x 1.04 x 1.02 = 5304 (the half year gets half the rate). Half-yearly: 5000 x 1.02^3 = 5306.04. The difference is 2.04."
+   },
+   {
+    "q": "A12. Joe is younger than Kathy. Mark was born after Joe. If these two statements are true, then 'Kathy is older than Mark' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "True",
+    "why": "Kathy is older than Joe, and Mark (born after Joe) is younger than Joe. So Kathy > Joe > Mark, and Kathy is older than Mark: true."
+   },
+   {
+    "q": "A13. Battery X lasts longer than Battery Y. Battery Y doesn't last as long as Battery Z. If these two statements are true, then 'Battery Z lasts longer than Battery X' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "Uncertain",
+    "why": "We only know Y is shorter-lived than both X and Z. X versus Z is never compared, so it is uncertain."
+   },
+   {
+    "q": "A14. Assume the statement is true and decide which conclusion follows. Statement: Government has spoiled many top-ranking financial institutions by appointing bureaucrats as Directors of these institutions. Conclusion I: Government should appoint Directors of financial institutes taking into consideration the person's expertise in finance. Conclusion II: The Director of a financial institute should have expertise commensurate with the financial work carried out by the institute.",
+    "options": [
+     "Only conclusion I follows",
+     "Only conclusion II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "answer": "Both I and II follow",
+    "why": "Bureaucrats without financial expertise spoiled the institutions, so both ideas follow: appoint people with finance expertise (I), matched to the institution's work (II)."
+   },
+   {
+    "q": "A15. Assume the statement is true and decide which conclusion follows. Statement: Population increase coupled with depleting resources is going to be the scenario of many developing countries in days to come. Conclusion I: The population of developing countries will not continue to increase in future. Conclusion II: It will be very difficult for the governments of developing countries to provide their people a decent quality of life.",
+    "options": [
+     "Only conclusion I follows",
+     "Only conclusion II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "answer": "Only conclusion II follows",
+    "why": "I contradicts the statement, which says population keeps increasing. II is the direct consequence of more people and fewer resources."
+   },
+   {
+    "q": "A16. Fill the blank: SCD, TEF, UGH, ____, WKL",
+    "options": [
+     "CMN",
+     "UJI",
+     "VIJ",
+     "IJT"
+    ],
+    "answer": "VIJ",
+    "why": "First letters run S, T, U, V, W. The pairs run CD, EF, GH, IJ, KL. So the missing term is VIJ."
+   },
+   {
+    "q": "A17. Fill the blank: FAG, GAF, HAI, IAH, ____",
+    "options": [
+     "JAK",
+     "HAL",
+     "HAK",
+     "JAI"
+    ],
+    "answer": "JAK",
+    "why": "Terms come in pairs that reverse the outer letters: FAG/GAF, HAI/IAH. The next pair starts JAK."
+   },
+   {
+    "q": "A18. Fill the blank: ELFA, GLHA, ILJA, ____, MLNA",
+    "options": [
+     "OLPA",
+     "KLMA",
+     "LLMA",
+     "KLLA"
+    ],
+    "answer": "KLLA",
+    "why": "First letters E, G, I, K, M and third letters F, H, J, L, N. L and A stay fixed, so the missing term is KLLA."
+   },
+   {
+    "q": "A19. An institute organised a fete, and 1/5 of the girls and 1/8 of the boys took part. What fraction of the total number of students took part?",
+    "options": [
+     "2/13",
+     "13/40",
+     "Data inadequate",
+     "None of these"
+    ],
+    "answer": "Data inadequate",
+    "why": "You cannot add 1/5 of the girls to 1/8 of the boys without knowing how many girls and boys there are, so the data is inadequate."
+   },
+   {
+    "q": "A21. A, B, C, D and E play a game of cards. A says to B: 'If you give me three cards, you will have as many as E has, and if I give you three cards, you will have as many as D has.' A and B together have 10 cards more than D and E together. B has two cards more than C, and the total number of cards is 133. How many cards does B have?",
+    "options": [
+     "23",
+     "25",
+     "27",
+     "29"
+    ],
+    "answer": "25",
+    "why": "B-3 = E and B+3 = D, so D+E = 2B. A+B = 2B+10, so A = B+10. C = B-2. Total: (B+10) + B + (B-2) + (B+3) + (B-3) = 5B+8 = 133, so B = 25."
+   },
+   {
+    "q": "A22. A pineapple costs UGX 7 each. A watermelon costs UGX 5 each. X spends UGX 38 on these fruits. The number of pineapples purchased is:",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "Data inadequate"
+    ],
+    "answer": "4",
+    "why": "7p + 5w = 38. Try p = 0..5: only p = 4 gives a whole number of watermelons (28 + 10 = 38, w = 2)."
+   },
+   {
+    "q": "A23. A girl counts on the fingers of her left hand: thumb 1, index finger 2, middle finger 3, ring finger 4, little finger 5, then reverses: ring finger 6, middle finger 7, and so on. She counts up to 1994. On which finger does she end?",
+    "options": [
+     "Thumb",
+     "Ring finger",
+     "Middle finger",
+     "Index finger"
+    ],
+    "answer": "Index finger",
+    "why": "The count repeats every 8 (thumb, index, middle, ring, little, ring, middle, index). 1994 = 8 x 249 + 2, and position 2 is the index finger."
+   },
+   {
+    "q": "A24. A man has UGX 480 in one-UGX notes, five-UGX notes and ten-UGX notes. The number of notes of each denomination is equal. What is the total number of notes he has?",
+    "options": [
+     "30",
+     "45",
+     "60",
+     "90"
+    ],
+    "answer": "90",
+    "why": "One of each note is 1 + 5 + 10 = 16. 480 / 16 = 30 of each kind, so 90 notes in total."
+   },
+   {
+    "q": "A25. Which one of the following is not a prime number?",
+    "options": [
+     "91",
+     "97",
+     "71",
+     "61"
+    ],
+    "answer": "91",
+    "why": "91 = 7 x 13. 97, 71 and 61 are prime."
+   },
+   {
+    "q": "A26. 112 x 54 = ?",
+    "options": [
+     "6048",
+     "6408",
+     "6804",
+     "6480"
+    ],
+    "answer": "6048",
+    "why": "112 x 54 = 112 x 50 + 112 x 4 = 5600 + 448 = 6048."
+   },
+   {
+    "q": "A27. (2^32 + 1) is completely divisible by a whole number. Which of the following numbers is also completely divisible by that number?",
+    "options": [
+     "2^16 + 1",
+     "2^16 - 1",
+     "7 x 2^23",
+     "2^96 + 1"
+    ],
+    "answer": "2^96 + 1",
+    "why": "Let a = 2^32. Then 2^96 + 1 = a^3 + 1 = (a + 1)(a^2 - a + 1), so it is divisible by a + 1 = 2^32 + 1, and so by any divisor of it."
+   },
+   {
+    "q": "A28. Arrange in a meaningful sequence: 1 Key, 2 Door, 3 Lock, 4 Room, 5 Switch on",
+    "options": [
+     "5, 1, 2, 4, 3",
+     "4, 2, 1, 5, 3",
+     "1, 2, 3, 5, 4",
+     "1, 3, 2, 4, 5"
+    ],
+    "answer": "1, 3, 2, 4, 5",
+    "why": "Take the key, unlock the lock, open the door, enter the room, switch on the light: 1, 3, 2, 4, 5."
+   },
+   {
+    "q": "A29. Arrange in a meaningful sequence: 1 Word, 2 Paragraph, 3 Sentence, 4 Letters, 5 Phrase",
+    "options": [
+     "4, 1, 5, 2, 3",
+     "4, 1, 3, 5, 2",
+     "4, 2, 5, 1, 3",
+     "4, 1, 5, 3, 2"
+    ],
+    "answer": "4, 1, 5, 3, 2",
+    "why": "From smallest to largest: letters, word, phrase, sentence, paragraph: 4, 1, 5, 3, 2."
+   },
+   {
+    "q": "A30. Arrange in a meaningful sequence: 1 Family, 2 Community, 3 Member, 4 Locality, 5 Country",
+    "options": [
+     "3, 1, 2, 4, 5",
+     "3, 1, 2, 5, 4",
+     "3, 1, 4, 2, 5",
+     "3, 1, 4, 5, 2"
+    ],
+    "answer": "3, 1, 4, 2, 5",
+    "why": "From smallest to largest: member, family, locality, community, country: 3, 1, 4, 2, 5."
+   },
+   {
+    "q": "A31. Choose the exact OPPOSITE of ENORMOUS",
+    "options": [
+     "Soft",
+     "Average",
+     "Tiny",
+     "Weak"
+    ],
+    "answer": "Tiny",
+    "why": "Enormous means very large; the opposite is tiny."
+   },
+   {
+    "q": "A32. Choose the exact OPPOSITE of ARTIFICIAL",
+    "options": [
+     "Red",
+     "Natural",
+     "Truthful",
+     "Solid"
+    ],
+    "answer": "Natural",
+    "why": "Artificial means man-made; the opposite is natural."
+   },
+   {
+    "q": "A33. Choose the exact OPPOSITE of EXODUS",
+    "options": [
+     "Influx",
+     "Home-coming",
+     "Return",
+     "Restoration"
+    ],
+    "answer": "Influx",
+    "why": "Exodus is a mass departure; the opposite is influx, a mass arrival."
+   },
+   {
+    "q": "A34. Choose the exact OPPOSITE of RELINQUISH",
+    "options": [
+     "Abdicate",
+     "Renounce",
+     "Possess",
+     "Deny"
+    ],
+    "answer": "Possess",
+    "why": "Relinquish means give up; the opposite is possess (keep). Abdicate and renounce are synonyms."
+   },
+   {
+    "q": "A35. Choose the exact OPPOSITE of EXPAND",
+    "options": [
+     "Convert",
+     "Condense",
+     "Congest",
+     "Conclude"
+    ],
+    "answer": "Condense",
+    "why": "Expand means grow larger; the opposite is condense (make smaller)."
+   },
+   {
+    "q": "A36. Choose the exact OPPOSITE of OBEYING",
+    "options": [
+     "Ordering",
+     "Following",
+     "Refusing",
+     "Contradicting"
+    ],
+    "answer": "Refusing",
+    "why": "Obeying means doing as told; the opposite is refusing."
+   },
+   {
+    "q": "A37. Choose the exact OPPOSITE of FRAUDULENT",
+    "options": [
+     "Candid",
+     "Direct",
+     "Forthright",
+     "Genuine"
+    ],
+    "answer": "Genuine",
+    "why": "Fraudulent means fake or deceitful; the opposite is genuine."
+   },
+   {
+    "q": "A38. What number comes next? 7, 10, 8, 11, 9, 12, ...",
+    "options": [
+     "9",
+     "10",
+     "13",
+     "14"
+    ],
+    "answer": "10",
+    "why": "The pattern alternates +3, -2: 7, 10, 8, 11, 9, 12, then 12 - 2 = 10."
+   },
+   {
+    "q": "A39. What number comes next? 36, 34, 30, 28, 24, ...",
+    "options": [
+     "20",
+     "22",
+     "23",
+     "26"
+    ],
+    "answer": "22",
+    "why": "The pattern alternates -2, -4: 36, 34, 30, 28, 24, then 24 - 2 = 22."
+   },
+   {
+    "q": "A40. What number comes next? 22, 21, 23, 22, 24, 23, ...",
+    "options": [
+     "22",
+     "24",
+     "25",
+     "26"
+    ],
+    "answer": "25",
+    "why": "The pattern alternates -1, +2: 22, 21, 23, 22, 24, 23, then 23 + 2 = 25."
+   },
+   {
+    "q": "A41. What number comes next? 53, 53, 40, 40, 27, 27, ...",
+    "options": [
+     "13",
+     "14",
+     "27",
+     "40"
+    ],
+    "answer": "14",
+    "why": "Each number appears twice and then drops by 13: 53, 40, 27, then 14."
+   },
+   {
+    "q": "A42. What number comes next? 21, 9, 21, 11, 21, 13, 21, ...",
+    "options": [
+     "14",
+     "15",
+     "21",
+     "23"
+    ],
+    "answer": "15",
+    "why": "21 alternates with a series that goes up by 2: 9, 11, 13, then 15."
+   },
+   {
+    "q": "A43. What number comes next? 58, 52, 46, 40, 34, ...",
+    "options": [
+     "26",
+     "28",
+     "30",
+     "32"
+    ],
+    "answer": "28",
+    "why": "Subtract 6 each time: 34 - 6 = 28."
+   },
+   {
+    "q": "A44. What number comes next? 8, 22, 8, 28, 8, ...",
+    "options": [
+     "8",
+     "30",
+     "34",
+     "36"
+    ],
+    "answer": "34",
+    "why": "8 alternates with a series that goes up by 6: 22, 28, then 34."
+   },
+   {
+    "q": "A45. What number comes next? 31, 29, 24, 22, 17, ...",
+    "options": [
+     "10",
+     "12",
+     "14",
+     "15"
+    ],
+    "answer": "15",
+    "why": "The pattern alternates -2, -5: 31, 29, 24, 22, 17, then 17 - 2 = 15."
+   },
+   {
+    "q": "A46. Complete the statement: 'Even if it rains I shall come' means ...",
+    "options": [
+     "if I come it will not rain",
+     "if it rains I shall not come",
+     "I will certainly come whether it rains or not",
+     "whenever there is rain I shall come",
+     "I am less likely to come if it rains"
+    ],
+    "answer": "I will certainly come whether it rains or not",
+    "why": "'Even if' means the condition does not change the outcome: I will come either way."
+   },
+   {
+    "q": "A47. Complete the statement: His appearance is unsmiling but ...",
+    "options": [
+     "his heart is full of compassion for others",
+     "he looks very serious on most occasions",
+     "people are afraid of him",
+     "he is uncompromising on matters of task performance",
+     "he is full of jealousy towards his colleagues"
+    ],
+    "answer": "his heart is full of compassion for others",
+    "why": "'But' signals a contrast with 'unsmiling', so the ending must be something warm."
+   },
+   {
+    "q": "A48. Complete the statement: It is not easy to remain tranquil when those around you ...",
+    "options": [
+     "behave in a socially acceptable manner",
+     "exhibit pleasant mannerism",
+     "are losing their heads",
+     "agree to whatever you say",
+     "exhibit generous and magnanimous gestures"
+    ],
+    "answer": "are losing their heads",
+    "why": "Staying calm is hard when others are panicking ('losing their heads')."
+   },
+   {
+    "q": "A49. Complete the statement: 'The food in this hotel is no match to what we ate in Hotel Kohinoor' means ...",
+    "options": [
+     "The food in this hotel is quite good compared to what we ate at Kohinoor",
+     "Hotel Kohinoor served us better quality food than what we get here",
+     "Both hotels have maintained good quality of food",
+     "It is better to eat food than remain hungry"
+    ],
+    "answer": "Hotel Kohinoor served us better quality food than what we get here",
+    "why": "'No match to' means much worse than, so Kohinoor's food was better."
+   },
+   {
+    "q": "A50. Complete the statement: Although initial investigations pointed towards him ...",
+    "options": [
+     "the preceding events corroborated his involvement in the crime",
+     "the additional information confirmed his guilt",
+     "the subsequent events established that he was guilty",
+     "the subsequent events proved that he was innocent",
+     "he gave an open confession of his crime"
+    ],
+    "answer": "the subsequent events proved that he was innocent",
+    "why": "'Although' signals the opposite of what the first part suggests: the evidence pointed at him, but he turned out innocent."
+   },
+   {
+    "q": "A51. Complete the statement: The weather outside was extremely pleasant and hence we decided to ...",
+    "options": [
+     "utilise our time in watching the television",
+     "refrain from going out for a morning walk",
+     "enjoy a morning ride in the open",
+     "employ this rare opportunity for writing letters",
+     "remain seated in our rooms in the bungalow"
+    ],
+    "answer": "enjoy a morning ride in the open",
+    "why": "Pleasant weather leads naturally to going outdoors; every other option stays inside or avoids going out."
+   },
+   {
+    "q": "A52. Which assumption is implicit? Statement: 'You are hereby appointed as a programmer with a probation period of one year and your performance will be reviewed at the end of the period for confirmation.' (a line in an appointment letter). Assumption I: The performance of an individual generally is not known at the time of the appointment offer. Assumption II: Generally, an individual tries to prove his worth in the probation period.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Both I and II are implicit",
+    "why": "A probation review only makes sense if performance is not yet known (I) and if people are expected to prove themselves in that time (II). Both are implicit."
+   },
+   {
+    "q": "A53. Which assumption is implicit? Statement: It is desirable to put the child in school at the age of 5 or so. Assumption I: At that age the child reaches the appropriate level of development and is ready to learn. Assumption II: Schools do not admit children after six years of age.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Only assumption I is implicit",
+    "why": "Recommending age 5 assumes children are ready to learn then (I). Nothing says schools refuse older children, so II is not implicit."
+   },
+   {
+    "q": "A54. Which assumption is implicit? Statement: 'In order to bring punctuality in our office, we must provide conveyance allowance to our employees.' (company in-charge to Personnel Manager). Assumption I: Conveyance allowance will not help in bringing punctuality. Assumption II: Discipline and reward should always go hand in hand.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Only assumption II is implicit",
+    "why": "Offering an allowance to get punctuality assumes rewards help discipline (II). I contradicts the speaker's plan."
+   },
+   {
+    "q": "A55. Which assumption is implicit? Statement: Unemployment allowance should be given to all unemployed youth above 18 years of age. Assumption I: There are unemployed youth who need monetary support. Assumption II: The government has sufficient funds to provide the allowance to all unemployed youth.",
+    "options": [
+     "Only assumption I is implicit",
+     "Only assumption II is implicit",
+     "Either I or II is implicit",
+     "Neither I nor II is implicit",
+     "Both I and II are implicit"
+    ],
+    "answer": "Both I and II are implicit",
+    "why": "Proposing the allowance assumes some youth need support (I), and recommending it for all assumes the money exists (II). Both are implicit."
+   },
+   {
+    "q": "A56. Six bells start tolling together and toll at intervals of 2, 4, 6, 8, 10 and 12 seconds respectively. In 30 minutes, how many times do they toll together?",
+    "options": [
+     "4",
+     "10",
+     "15",
+     "16"
+    ],
+    "answer": "16",
+    "why": "The bells toll together every LCM(2, 4, 6, 8, 10, 12) = 120 seconds = 2 minutes. In 30 minutes that is 15 more times, plus the first toll at the start: 16."
+   },
+   {
+    "q": "A57. Let N be the greatest number that will divide 1305, 4665 and 6905 leaving the same remainder in each case. The sum of the digits of N is:",
+    "options": [
+     "4",
+     "5",
+     "6",
+     "8"
+    ],
+    "answer": "4",
+    "why": "If the remainders are equal, N divides the differences: 3360, 2240, 5600. Their HCF is 1120, and 1 + 1 + 2 + 0 = 4."
+   },
+   {
+    "q": "A58. The greatest four-digit number which is divisible by 15, 25, 40 and 75 is:",
+    "options": [
+     "9000",
+     "9600",
+     "9400",
+     "9800"
+    ],
+    "answer": "9600",
+    "why": "LCM(15, 25, 40, 75) = 600. The largest 4-digit multiple is 600 x 16 = 9600."
+   },
+   {
+    "q": "A59. The GCD of 1.08, 0.36 and 0.9 is:",
+    "options": [
+     "0.03",
+     "0.9",
+     "0.18",
+     "0.108"
+    ],
+    "answer": "0.18",
+    "why": "Scale by 100: HCF(108, 36, 90) = 18, so the GCD is 0.18."
+   },
+   {
+    "q": "A60. The least multiple of 7 which leaves a remainder of 4 when divided by 6, 9, 15 and 18 is:",
+    "options": [
+     "74",
+     "94",
+     "184",
+     "364"
+    ],
+    "answer": "364",
+    "why": "LCM(6, 9, 15, 18) = 90, so the number is 90k + 4. It must be divisible by 7: k = 4 gives 364 = 7 x 52."
+   },
+   {
+    "q": "B1. Which statement must be true? Georgia is older than her cousin Marsha. Marsha's brother Bart is older than Georgia. When Marsha and Bart visit Georgia, all three like to play Monopoly. Marsha wins more often than Georgia does.",
+    "options": [
+     "When he plays Monopoly with Marsha and Georgia, Bart often loses.",
+     "Of the three, Georgia is the oldest.",
+     "Georgia hates to lose at Monopoly.",
+     "Of the three, Marsha is the youngest."
+    ],
+    "answer": "Of the three, Marsha is the youngest.",
+    "why": "Bart is older than Georgia, who is older than Marsha, so Marsha is the youngest. Who wins says nothing about age."
+   },
+   {
+    "q": "B2. KCB Bank Uganda invested UGX 600 million in a fixed deposit for 2 years at 10% p.a. compound interest. How much (in millions) will KCB get on maturity?",
+    "options": [
+     "650",
+     "700",
+     "726",
+     "300"
+    ],
+    "answer": "726",
+    "why": "600 x 1.10^2 = 600 x 1.21 = 726 million."
+   },
+   {
+    "q": "B3. After spending $302.22, a sum of $432.78 remains for the purchase of office stationery. What was the sum originally allowed?",
+    "options": [
+     "$715",
+     "$720",
+     "$725",
+     "$730",
+     "$735"
+    ],
+    "answer": "$735",
+    "why": "Original = 302.22 + 432.78 = 735."
+   },
+   {
+    "q": "B4. A restaurant bill is made up of $12.50 for starters, $28.55 for main courses and $8.95 for desserts, plus a 15% service charge. How much is the bill?",
+    "options": [
+     "$56.50",
+     "$57.50",
+     "$57.00",
+     "$59.50",
+     "$60.50"
+    ],
+    "answer": "$57.50",
+    "why": "12.50 + 28.55 + 8.95 = 50.00, and 50.00 x 1.15 = 57.50."
+   },
+   {
+    "q": "B5. The cost price of 20 articles is the same as the selling price of x articles. If the profit is 25%, then the value of x is:",
+    "options": [
+     "10",
+     "16",
+     "18",
+     "25"
+    ],
+    "answer": "16",
+    "why": "20 x cost = x x 1.25 x cost, so x = 20 / 1.25 = 16."
+   },
+   {
+    "q": "B6. A fruit basket contains more apples than lemons. There are more lemons in the basket than oranges. If these two statements are true, then 'The basket contains more apples than oranges' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "True",
+    "why": "Apples > lemons > oranges, so apples > oranges: true."
+   },
+   {
+    "q": "B7. The temperature on Monday was lower than on Tuesday. The temperature on Wednesday was lower than on Tuesday. If these two statements are true, then 'The temperature on Monday was higher than on Wednesday' is:",
+    "options": [
+     "True",
+     "False",
+     "Uncertain"
+    ],
+    "answer": "Uncertain",
+    "why": "Tuesday was warmest, but Monday and Wednesday are never compared with each other: uncertain."
+   },
+   {
+    "q": "B8. Fill the blank: CMM, EOO, GQQ, ____, KUU",
+    "options": [
+     "GRR",
+     "GSS",
+     "ISS",
+     "ITT"
+    ],
+    "answer": "ISS",
+    "why": "First letters C, E, G, I, K and pairs MM, OO, QQ, SS, UU, so the missing term is ISS."
+   },
+   {
+    "q": "B9. The total of the ages of Amar, Akbar and Anthony is 80 years. What was the total of their ages three years ago?",
+    "options": [
+     "71 years",
+     "72 years",
+     "74 years",
+     "77 years"
+    ],
+    "answer": "71 years",
+    "why": "Each of the 3 people was 3 years younger: 80 - 9 = 71."
+   },
+   {
+    "q": "B10. Two bus tickets from city A to B and three tickets from city A to C cost UGX 77, but three tickets from A to B and two tickets from A to C cost UGX 73. What are the fares from A to B and from A to C?",
+    "options": [
+     "UGX 4, UGX 23",
+     "UGX 13, UGX 17",
+     "UGX 15, UGX 14",
+     "UGX 17, UGX 13"
+    ],
+    "answer": "UGX 13, UGX 17",
+    "why": "2B + 3C = 77 and 3B + 2C = 73. Adding gives 5(B + C) = 150, so B + C = 30. Subtracting gives C - B = 4. So B = 13, C = 17."
+   },
+   {
+    "q": "B11. A number of friends planned to spend UGX 96 on eatables for a picnic. Four of them did not turn up, so the remaining ones had to contribute UGX 4 each extra. How many attended the picnic?",
+    "options": [
+     "8",
+     "10",
+     "12",
+     "16"
+    ],
+    "answer": "8",
+    "why": "With n people planned: 96/(n-4) - 96/n = 4, so n(n-4) = 96 and n = 12. 12 - 4 = 8 attended."
+   },
+   {
+    "q": "B12. A woman says: 'If you reverse my own age, the figures represent my husband's age. He is, of course, senior to me, and the difference between our ages is one-eleventh of their sum.' The woman's age is:",
+    "options": [
+     "23",
+     "34",
+     "45",
+     "None of these"
+    ],
+    "answer": "45",
+    "why": "Ages 10a+b and 10b+a. Difference 9(b-a) = sum/11 = (a+b), so 8b = 10a, a = 4, b = 5. She is 45, he is 54 (difference 9, sum 99)."
+   },
+   {
+    "q": "B13. What least number must be added to 1056 so that the sum is completely divisible by 23?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "18"
+    ],
+    "answer": "2",
+    "why": "1056 = 23 x 45 + 21, so add 2 to reach 23 x 46 = 1058."
+   },
+   {
+    "q": "B14. Choose the exact OPPOSITE of COMMISSIONED",
+    "options": [
+     "Started",
+     "Closed",
+     "Finished",
+     "Terminated"
+    ],
+    "answer": "Terminated",
+    "why": "Commissioned means put into service; the opposite is terminated."
+   },
+   {
+    "q": "B15. Choose the exact OPPOSITE of MORTAL",
+    "options": [
+     "Divine",
+     "Immortal",
+     "Spiritual",
+     "Human"
+    ],
+    "answer": "Immortal",
+    "why": "Mortal means subject to death; the exact opposite is immortal."
+   },
+   {
+    "q": "B16. Choose the exact OPPOSITE of QUIESCENT",
+    "options": [
+     "Active",
+     "Dormant",
+     "Weak",
+     "Unconcerned"
+    ],
+    "answer": "Active",
+    "why": "Quiescent means inactive or dormant; the opposite is active."
+   }
+  ]
+ }
+]
