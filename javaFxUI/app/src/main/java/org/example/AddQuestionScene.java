@@ -106,7 +106,7 @@ public class AddQuestionScene {
         );
 
         Rectangle2D screenBounds = Screen.getPrimary().getBounds();
-        scene = new Scene(layout, screenBounds.getWidth(), screenBounds.getHeight());
+        scene = AppScene.create(primaryStage, layout);
 
         updateQuestionListView();
     }
@@ -167,7 +167,7 @@ public class AddQuestionScene {
             }
 
         } catch (Exception e) {
-            e.printStackTrace();
+            SessionLog.error(e);
         }
     }
 
@@ -206,7 +206,7 @@ public class AddQuestionScene {
             }
 
         } catch (Exception e) {
-            e.printStackTrace();
+            SessionLog.error(e);
         }
     }
 
@@ -265,7 +265,7 @@ public class AddQuestionScene {
             try {
                 new Dashboard(primaryStage, name, role, email).start(primaryStage);
             } catch (Exception e) {
-                e.printStackTrace();
+                SessionLog.error(e);
             }
         });
     }

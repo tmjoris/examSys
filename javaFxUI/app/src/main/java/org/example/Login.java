@@ -31,6 +31,7 @@ public class Login extends Application {
     @Override
     public void start(Stage primaryStage) {
         this.primaryStage = primaryStage;
+        SessionLog.attach(primaryStage);
         primaryStage.setTitle("USIU Africa Exam System");
         loadLoginScene();
         primaryStage.show();
@@ -106,7 +107,7 @@ public class Login extends Application {
 
         vbox.getChildren().add(grid);
         Rectangle2D screenBounds = Screen.getPrimary().getBounds();
-        Scene scene = new Scene(vbox, screenBounds.getWidth(), screenBounds.getHeight());
+        Scene scene = AppScene.create(primaryStage, vbox);
         primaryStage.setScene(scene);
     }
 
@@ -159,7 +160,7 @@ public class Login extends Application {
             try {
                 new Dashboard(primaryStage, name, role, email).start(primaryStage);
             } catch (Exception e) {
-                e.printStackTrace();
+                SessionLog.error(e);
             }
         });
     }

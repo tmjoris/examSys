@@ -62,7 +62,7 @@ public class MakeExamScene extends Application {
         vbox.getChildren().addAll(courseLabel, courseField, examNameLabel, examNameField, submitButton);
 
         Rectangle2D screenBounds = Screen.getPrimary().getBounds();
-        Scene scene = new Scene(vbox, screenBounds.getWidth(), screenBounds.getHeight());
+        Scene scene = AppScene.create(primaryStage, vbox);
         primaryStage.setScene(scene);
         primaryStage.show();
     }
@@ -99,7 +99,7 @@ public class MakeExamScene extends Application {
             }
 
         } catch (Exception e) {
-            e.printStackTrace();
+            SessionLog.error(e);
         }
     }
 

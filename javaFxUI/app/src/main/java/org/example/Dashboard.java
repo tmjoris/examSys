@@ -75,7 +75,7 @@ public class Dashboard extends Application {
         root.setCenter(contentArea);
 
         Rectangle2D screenBounds = Screen.getPrimary().getBounds();
-        Scene scene = new Scene(root, screenBounds.getWidth(), screenBounds.getHeight());
+        Scene scene = AppScene.create(primaryStage, root);
         primaryStage.setScene(scene);
         primaryStage.setMaximized(true);
         primaryStage.setScene(scene);
@@ -106,7 +106,12 @@ public class Dashboard extends Application {
 
     private Button createSidebarButton(String text) {
         Button button = new Button(text);
-        button.setStyle("-fx-background-color: transparent; -fx-text-fill: white; -fx-pref-width: 150; -fx-alignment: baseline-left;");
+        String base = "-fx-text-fill: white; -fx-pref-width: 150; -fx-alignment: baseline-left; -fx-cursor: hand; -fx-background-radius: 4;";
+        Runnable restyle = () -> button.setStyle(base + "-fx-background-color: "
+                + (button.isPressed() ? "#555555" : button.isHover() ? "#3d3d3d" : "transparent") + ";");
+        button.hoverProperty().addListener((obs, was, now) -> restyle.run());
+        button.pressedProperty().addListener((obs, was, now) -> restyle.run());
+        restyle.run();
         return button;
     }
 
@@ -120,7 +125,7 @@ public class Dashboard extends Application {
         try {
             new Login().start(primaryStage); 
         } catch (Exception e) {
-            e.printStackTrace();
+            SessionLog.error(e);
         }
     });
     }
@@ -227,7 +232,7 @@ public class Dashboard extends Application {
                     messageLabel.setTextFill(Color.RED);
                 }
             } catch (Exception ex) {
-                ex.printStackTrace();
+                SessionLog.error(ex);
                 messageLabel.setText("Failed to create user: " + ex.getMessage());
                 messageLabel.setTextFill(Color.RED);
             }
@@ -250,7 +255,7 @@ public class Dashboard extends Application {
                 messageLabel,
                 backToDashboardButton);
         Rectangle2D screenBounds = Screen.getPrimary().getBounds();
-        Scene createUserScene = new Scene(createUserLayout, screenBounds.getWidth(), screenBounds.getHeight());
+        Scene createUserScene = AppScene.create(primaryStage, createUserLayout);
         primaryStage.setScene(createUserScene);
         primaryStage.setTitle("Create " + role);
     }
@@ -300,7 +305,7 @@ public class Dashboard extends Application {
                 }
             }
         } catch (Exception e) {
-            e.printStackTrace();
+            SessionLog.error(e);
             Label errorLabel = new Label("Failed to load scores: " + e.getMessage());
             contentArea.getChildren().add(errorLabel);
         }
@@ -311,7 +316,7 @@ public class Dashboard extends Application {
             try {
                 new MakeExamScene(primaryStage, name, role, email).start(primaryStage);
             } catch (Exception e) {
-                e.printStackTrace();
+                SessionLog.error(e);
             }
         });
     }
@@ -321,7 +326,7 @@ public class Dashboard extends Application {
             try {
                 new StudentExamScene(primaryStage, name, role, email).start(primaryStage);
             } catch (Exception e) {
-                e.printStackTrace();
+                SessionLog.error(e);
             }
         });
     }
