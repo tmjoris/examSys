@@ -1,0 +1,175 @@
+/* ExamSys look, modelled on Blackboard Learn Ultra's test pages. */
+
+.root {
+    -fx-font-family: "Open Sans", "Noto Sans", "Ubuntu", "DejaVu Sans", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #ffffff;
+}
+
+/* ---------- text ---------- */
+.page-title {
+    -fx-font-family: "Noto Serif", "DejaVu Serif", serif;
+    -fx-font-size: 28px;
+    -fx-text-fill: #262626;
+}
+.course-label { -fx-font-size: 13px; -fx-text-fill: #545454; }
+.section-title { -fx-font-size: 17px; -fx-font-weight: bold; -fx-text-fill: #262626; }
+.muted { -fx-text-fill: #545454; }
+.strong { -fx-font-weight: bold; -fx-text-fill: #262626; }
+.link { -fx-text-fill: #0068b3; -fx-cursor: hand; -fx-underline: false; }
+.link:hover { -fx-underline: true; }
+
+/* ---------- layout pieces ---------- */
+.page-header {
+    -fx-padding: 18 32 14 32;
+    -fx-border-color: transparent transparent #e5e5e5 transparent;
+}
+.card-box {
+    -fx-border-color: #cdcdcd;
+    -fx-border-radius: 3;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 3;
+    -fx-padding: 16;
+}
+.info-banner {
+    -fx-background-color: #d5f3fc;
+    -fx-padding: 7 32;
+}
+.warning-banner {
+    -fx-background-color: #fff1c2;
+    -fx-padding: 8 32;
+}
+.warning-banner .label { -fx-text-fill: #5c4300; -fx-font-weight: bold; }
+.side-panel {
+    -fx-padding: 4 24 24 24;
+    -fx-border-color: transparent transparent transparent #e5e5e5;
+}
+.detail-row {
+    -fx-padding: 10 0;
+    -fx-border-color: transparent transparent #e5e5e5 transparent;
+}
+.bottom-bar {
+    -fx-background-color: #f8f8f8;
+    -fx-border-color: #cdcdcd transparent transparent transparent;
+    -fx-padding: 10 32;
+}
+
+/* ---------- buttons ---------- */
+.btn-primary {
+    -fx-background-color: #262626;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 2;
+    -fx-padding: 9 40;
+    -fx-cursor: hand;
+}
+.btn-primary:hover { -fx-background-color: #000000; }
+.btn-primary:pressed { -fx-background-color: #444444; }
+.btn-primary:disabled { -fx-opacity: 0.45; }
+.btn-secondary {
+    -fx-background-color: #d9d9d9;
+    -fx-text-fill: #262626;
+    -fx-background-radius: 2;
+    -fx-padding: 9 28;
+    -fx-cursor: hand;
+}
+.btn-secondary:hover { -fx-background-color: #c6c6c6; }
+.btn-secondary:pressed { -fx-background-color: #b3b3b3; }
+
+/* ---------- exam list ---------- */
+.exam-row {
+    -fx-padding: 14 18;
+    -fx-border-color: transparent transparent #e5e5e5 transparent;
+    -fx-cursor: hand;
+    -fx-background-color: #ffffff;
+}
+.exam-row:hover { -fx-background-color: #f3f3f3; }
+.exam-icon {
+    -fx-background-color: #262626;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 6 8;
+    -fx-background-radius: 3;
+}
+
+/* ---------- progress + timer ---------- */
+.progress-track {
+    -fx-background-color: #ecd3f1;
+    -fx-background-radius: 5;
+    -fx-min-height: 9;
+    -fx-max-height: 9;
+}
+.progress-fill {
+    -fx-background-color: #9b30b0;
+    -fx-background-radius: 5;
+    -fx-min-height: 9;
+    -fx-max-height: 9;
+}
+.timer { -fx-font-size: 14px; -fx-text-fill: #262626; }
+.timer-low { -fx-text-fill: #c0392b; -fx-font-weight: bold; }
+.eye {
+    -fx-background-color: transparent;
+    -fx-text-fill: #262626;
+    -fx-padding: 0 4;
+    -fx-cursor: hand;
+}
+.eye:hover { -fx-underline: true; }
+
+/* ---------- questions ---------- */
+.question {
+    -fx-padding: 18 0 22 0;
+    -fx-border-color: transparent transparent #e5e5e5 transparent;
+}
+.question-title { -fx-font-size: 18px; -fx-text-fill: #262626; }
+.points-pill {
+    -fx-border-color: #262626;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+    -fx-padding: 3 14;
+    -fx-font-size: 13px;
+}
+.option {
+    -fx-background-color: #f2f2f2;
+    -fx-padding: 9 12;
+    -fx-cursor: hand;
+    -fx-spacing: 12;
+}
+.option:hover { -fx-background-color: #e3e3e3; }
+.option .option-text { -fx-text-fill: #262626; }
+.letter {
+    -fx-border-color: #262626;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 14;
+    -fx-min-width: 28;
+    -fx-min-height: 28;
+    -fx-max-width: 28;
+    -fx-max-height: 28;
+    -fx-alignment: center;
+    -fx-font-weight: bold;
+    -fx-text-fill: #262626;
+}
+.option-selected { -fx-background-color: #262626; }
+.option-selected:hover { -fx-background-color: #262626; }
+.option-selected .option-text { -fx-text-fill: #ffffff; -fx-font-weight: bold; }
+.option-selected .letter { -fx-border-color: #ffffff; -fx-text-fill: #ffffff; }
+
+/* ---------- pop-ups ---------- */
+.modal-scrim { -fx-background-color: rgba(0, 0, 0, 0.45); }
+.modal {
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 24, 0, 0, 6);
+    -fx-max-width: 520;
+}
+.modal-body { -fx-padding: 22 24 26 24; -fx-spacing: 14; }
+.modal-title { -fx-font-size: 24px; -fx-text-fill: #262626; }
+.modal-actions {
+    -fx-padding: 14 24;
+    -fx-spacing: 10;
+    -fx-alignment: center-right;
+    -fx-border-color: #e5e5e5 transparent transparent transparent;
+}
+
+/* ---------- startup checklist (Respondus-style) ---------- */
+.check-ok { -fx-text-fill: #1e8449; -fx-font-weight: bold; }
+.check-bad { -fx-text-fill: #c0392b; -fx-font-weight: bold; }
