@@ -34,6 +34,7 @@ public class QuestionController {
         question.setQuestionText(questionDTO.getQuestionText());
         question.setOptions(questionDTO.getOptions()); // Store list of options
         question.setCorrectAnswer(questionDTO.getCorrectAnswer());
+        question.setExplanation(questionDTO.getExplanation());
 
         return questionRepository.save(question);
     }

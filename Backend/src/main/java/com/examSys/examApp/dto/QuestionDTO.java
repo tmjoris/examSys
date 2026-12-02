@@ -7,6 +7,7 @@ public class QuestionDTO {
     private String questionText;
     private List<String> options;
     private String correctAnswer;
+    private String explanation;
 
     public Long getExamId() {
         return examId;
@@ -38,5 +39,13 @@ public class QuestionDTO {
 
     public void setCorrectAnswer(String correctAnswer) {
         this.correctAnswer = correctAnswer;
+    }
+
+    public String getExplanation() {
+        return explanation;
+    }
+
+    public void setExplanation(String explanation) {
+        this.explanation = explanation;
     }
 }

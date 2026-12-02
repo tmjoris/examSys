@@ -16,6 +16,10 @@ public class Question {
     private List<String> options;  // Multiple choices
 
     private String correctAnswer;
+
+    // Shown to the student after the exam: why the correct answer is right.
+    @Column(length = 2000)
+    private String explanation;
     
     @ManyToOne
     private Exam exam;
@@ -51,6 +55,14 @@ public class Question {
 
     public void setCorrectAnswer(String correctAnswer) {
         this.correctAnswer = correctAnswer;
+    }
+
+    public String getExplanation() {
+        return explanation;
+    }
+
+    public void setExplanation(String explanation) {
+        this.explanation = explanation;
     }
 
     public Exam getExam() {

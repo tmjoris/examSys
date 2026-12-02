@@ -65,6 +65,9 @@ public class ExamController {
         existingQuestion.setQuestionText(questionDTO.getQuestionText());
         existingQuestion.setOptions(questionDTO.getOptions());
         existingQuestion.setCorrectAnswer(questionDTO.getCorrectAnswer());
+        if (questionDTO.getExplanation() != null) {
+            existingQuestion.setExplanation(questionDTO.getExplanation());
+        }
 
         Question updatedQuestion = questionRepository.save(existingQuestion);
         return new ResponseEntity<>(updatedQuestion, HttpStatus.OK);
